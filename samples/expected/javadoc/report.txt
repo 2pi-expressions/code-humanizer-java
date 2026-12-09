@@ -1,0 +1,17 @@
+Tags.java:5: warning: [javadoc-tags] The documentation comment has no '@param <U>' tag
+/**
+^
+Tags.java:11: warning: [javadoc-tags] The documentation comment has no '@param size' tag
+    /**
+    ^
+Tags.java:11: warning: [javadoc-tags] The documentation comment has no '@param <V>' tag
+    /**
+    ^
+Tags.java:11: warning: [javadoc-tags] The documentation comment has no '@throws IOException' tag
+    /**
+    ^
+Tags.java:32: warning: [javadoc-tags] The documentation comment has no '@param y' tag
+    /**
+    ^
+5 warnings
+2pih4j repair: 3 files, maximum line length 100, 3 repaired, 5 findings left.

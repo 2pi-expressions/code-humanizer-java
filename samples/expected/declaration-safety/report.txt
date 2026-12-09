@@ -1,0 +1,26 @@
+ArrayDimensions.java:8: warning: [array-type-style] Array brackets belong to the type, not to the name
+    int withComment /* dimension */ [];
+        ^
+ArrayDimensions.java:9: warning: [array-type-style] Array brackets belong to the type, not to the name
+    String annotated @Mark [];
+           ^
+ArrayDimensions.java:10: warning: [array-type-style] Array brackets belong to the type, not to the name
+    String @Mark [] annotatedType[];
+                    ^
+ArrayDimensions.java:11: warning: [array-type-style] Array brackets belong to the type, not to the name
+    String annotatedDeclarator[] @Mark [];
+           ^
+SharedArrayComments.java:2: warning: [array-type-style] The variables of one declaration have the same array dimensions
+    int /* unit is centimetres */ width, heights[];
+                                         ^
+SharedArrayComments.java:2: warning: [single-declaration] Each variable has a declaration of its own
+    int /* unit is centimetres */ width, heights[];
+                                         ^
+SharedArrayComments.java:3: warning: [array-type-style] The variables of one declaration have the same array dimensions
+    int count, corrections[]; // Counts and corrections are reported together.
+               ^
+SharedArrayComments.java:3: warning: [single-declaration] Each variable has a declaration of its own
+    int count, corrections[]; // Counts and corrections are reported together.
+               ^
+8 warnings
+2pih4j repair: 6 files, maximum line length 100, 5 repaired, 8 findings left.

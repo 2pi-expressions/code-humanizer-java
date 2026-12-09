@@ -1,0 +1,8 @@
+EscapedDelimiters.java:7: warning: [opening-marker-line] The content of '(' spans lines, so '(' ends its line
+        return sum(\u000a 1,
+                  ^
+EscapedDelimiters.java:13: warning: [opening-marker-line] The content of '(' spans lines, so '(' ends its line
+        return sum( // This line comment ends at the escape.\u000a 1,
+                  ^
+2 warnings
+2pih4j repair: 1 file, maximum line length 120, 1 repaired, 2 findings left.

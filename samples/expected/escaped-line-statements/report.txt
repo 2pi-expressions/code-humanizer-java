@@ -1,0 +1,11 @@
+TranslatedLines.java:2: warning: [statement-per-line] A body on one line holds several statements only when its whole statement fits on the line
+    void run() {\u000a mark();\u000a mark();\u000a }
+                                     ^
+TranslatedLines.java:5: warning: [statement-per-line] Each statement, member, or import starts its own line
+        mark(); // comment ends here\u000a mark();
+                                           ^
+TranslatedLines.java:14: warning: [statement-per-line] Each statement, member, or import starts its own line
+        mark();\u000a mark();
+                      ^
+3 warnings
+2pih4j repair: 1 file, maximum line length 36, 1 repaired, 3 findings left.

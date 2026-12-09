@@ -1,0 +1,5 @@
+Calls.java:16: warning: [line-length] The line is 71 columns long; the maximum is 50; no candidate break makes it fit
+        String text = "a string literal much too long to fit any line";
+^
+1 warning
+2pih4j repair: 1 file, maximum line length 50, 1 repaired, 1 finding left.

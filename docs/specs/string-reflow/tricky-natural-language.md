@@ -1,0 +1,92 @@
+# Natural Language Containing SQL Verbs (SELECT, FROM, WHERE, UPDATE, DELETE, JOIN, ORDER BY)
+
+- "Select a valid payment method from the dropdown list before continuing."
+- "Please update your billing address where applicable so we can process your order."
+- "You can delete items from your cart at any time before checkout."
+- "Select all records from the archive where the status is marked as pending."
+- "Drop the file here or click to select a document from your computer."
+- "Create a new table or join an existing workspace to collaborate with your team."
+- "Order by tomorrow at 5:00 PM to guarantee delivery from our local warehouse."
+- "Insert your card into the reader and wait for the prompt on screen."
+- "Group by category to see where most of your monthly budget is going."
+- "Select between light and dark mode from the appearance settings menu."
+- "We could not update the profile because some required fields are missing."
+- "Alter your travel dates to find lower fares from nearby airports."
+- "Grant access to external collaborators only when necessary for the project."
+- "Fetch the latest updates from the server before merging your changes."
+- "Limit one coupon per customer; discounts do not apply to gift cards."
+
+# Technical Error & Log Messages With Code-Like Symbols (:, =, (), [], /, '...')
+
+- "Failed to connect to database: connection refused after 3 retries."
+- "Invalid input: expected a positive integer, but received a negative value."
+- "User 'admin' is not authorized to perform this action (error code: 403)."
+- "Configuration error: 'max_connections' must be greater than or equal to 1."
+- "Timeout exceeded (30,000 ms) while waiting for response from upstream service."
+- "Warning: disk usage on /var/log has reached 92% of total capacity."
+- "Cannot parse date string '2026-11-27': format must match YYYY-MM-DD."
+- "Authentication failed: token expired or signature could not be verified."
+- "Null value encountered where non-null object was expected during initialization."
+- "Rate limit exceeded: please wait 60 seconds before making another request."
+- "File not found at path '/etc/app/config.yaml'; falling back to default settings."
+- "Unable to acquire lock on resource [session-cache]; another thread holds it."
+- "Session terminated unexpectedly (exit code = 137); check memory limits."
+- "Duplicate entry detected: an account with this email address already exists."
+- "Service unavailable: maintenance window is active from 02:00 to 04:00 UTC."
+
+# CLI Help Text, Usage Descriptions & Documentation Prose
+
+- "Usage: run the command with --verbose to print detailed diagnostic output."
+- "Specify the output directory using -o or leave blank to use the current folder."
+- "Set environment variable JAVA_HOME before launching the background worker."
+- "By default, logs are rotated daily and compressed using gzip after seven days."
+- "Pass --dry-run to preview changes without modifying any files on disk."
+- "If set to true, the client will automatically retry failed HTTP POST requests."
+- "Requires Python 3.10 or higher with standard library support enabled."
+- "Enables strict mode, which rejects unknown JSON properties during deserialization."
+- "Note: trailing slashes in URLs are stripped automatically before routing."
+- "Returns true if the collection contains at least one matching element; false otherwise."
+- "Computes the SHA-256 checksum of the input stream without loading it into memory."
+- "Deprecated: use the new asynchronous client instead of this blocking method."
+- "Throws an IllegalArgumentException if the start date is after the end date."
+- "When enabled, background threads will periodically flush buffered metrics to disk."
+- "Supports wildcards such as * and ? when filtering filenames in the directory."
+
+# All-Caps Acronyms, Formulas, Math & Structured Prose
+
+- "All prices are listed in USD or CAD and include applicable HST/GST taxes."
+- "Ensure TLS 1.3 and AES-256 encryption are enabled for all external API traffic."
+- "Total cost = base price + shipping fee - promotional discount (if eligible)."
+- "Our SLA guarantees 99.95% uptime across all US-EAST and EU-WEST regions."
+- "Ratio must satisfy 0 < alpha <= 1.0 for the convergence guarantee to hold."
+- "Please review the Terms of Service (TOS) and Privacy Policy before signing up."
+- "Contact IT Support at ext. 4412 or email helpdesk@example.com for assistance."
+- "Enter your 6-digit OTP code sent via SMS to verify your phone number."
+- "SKU #A-1049 is currently out of stock; expected restock date is December 15."
+- "Step 1: Open Settings. Step 2: Click Security. Step 3: Enable 2FA."
+
+# Format-String & Localization Templates (`%s`, `{0}`, `${var}`)
+
+- "Welcome back, {0}! You have {1} unread notifications in your inbox."
+- "Are you sure you want to permanently delete '%s'? This action cannot be undone."
+- "Your order #{orderId} has shipped and will arrive on {deliveryDate}."
+- "Downloaded %d of %d files (%s remaining) at an average speed of %.1f MB/s."
+- "Hello ${user.firstName}, your password will expire in ${daysLeft} days."
+- "Showing results {start} through {end} of {total} matching documents."
+- "Could not save changes to \"%s\" because the file is marked read-only."
+- "Transfer of $%s from account %s to account %s completed successfully."
+- "At least {min} characters are required, including one uppercase letter and one digit."
+- "Invalid parameter '%s': expected one of [READ, WRITE, ADMIN], got '%s'."
+
+# Conversational, Legal & UI Microcopy With Heavy Punctuation
+
+- "Wait—are you sure you want to leave? Any unsaved progress will be lost!"
+- "We've updated our cookie policy; click 'Accept All' or 'Manage Preferences' below."
+- "It's taking longer than usual to load your dashboard—hang tight, we're on it."
+- "Search by name, email, order #, or tracking ID (e.g., '1Z999AA10123456784')."
+- "No results found for \"select * from users\"—try broadening your search terms."
+- "Tip: press Ctrl+Shift+P (or Cmd+Shift+P on macOS) to open the command palette."
+- "You're currently offline; changes will sync automatically once reconnected."
+- "Read/write permissions are required on both the source and destination folders."
+- "Why am I seeing this? Your organization's administrator enabled single sign-on."
+- "Congratulations! Your account setup is 100% complete—ready to get started?"

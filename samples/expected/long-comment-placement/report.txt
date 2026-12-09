@@ -1,0 +1,8 @@
+CommentPlacement.java:25: warning: [line-length] The line is 110 columns long; the maximum is 55; no candidate break makes it fit
+        if (changed) { /* The dispatch log has a long description that cannot fit under the opening marker. */
+^
+CommentPlacement.java:28: warning: [line-length] The line is 66 columns long; the maximum is 55; no candidate break makes it fit
+        record(6); /* The note on this action deliberately extends
+^
+2 warnings
+2pih4j repair: 1 file, maximum line length 55, 1 repaired, 2 findings left.

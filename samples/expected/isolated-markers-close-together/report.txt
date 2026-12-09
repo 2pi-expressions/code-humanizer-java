@@ -1,0 +1,8 @@
+SharedMarkers.java:30: warning: [markers-close-together] Blocks opened on this line close on 2 different lines; they close together
+        return sum(\u000a sum(
+                             ^
+SharedMarkers.java:39: warning: [markers-close-together] A line closes blocks opened on 2 other lines; it may close those of at most one
+                2, 3)\u000a);
+                    ^
+2 warnings
+2pih4j repair: 1 file, maximum line length 120, 1 repaired, 2 findings left.

@@ -1,0 +1,104 @@
+ReflowedDocumentation.java:4: warning: [line-length] The line is 91 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+ * Comment reflow rewraps documentation prose that is too long for its line, between words.
+^
+ReflowedDocumentation.java:5: warning: [line-length] The line is 88 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+ * The words that no longer fit continue on the next line, because the long line ends in
+^
+ReflowedDocumentation.java:8: warning: [line-length] The line is 87 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+ * <p>A paragraph that begins with a tag keeps the tag at its start and wraps its text.
+^
+ReflowedDocumentation.java:9: warning: [line-length] The line is 77 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+ * A long line that ends a sentence keeps the break that follows it, as here.
+^
+ReflowedDocumentation.java:13: warning: [line-length] The line is 85 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+ *   <li>A list item whose text is long enough to need a second line of its own.</li>
+^
+ReflowedDocumentation.java:17: warning: [line-length] The line is 99 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+ * <p>Inline tags such as {@link java.util.Map#getOrDefault(Object, Object) the getter} stay whole.
+^
+ReflowedDocumentation.java:18: warning: [line-length] The line is 95 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+ * So do <a href="https://example.com/a/long/address">links</a> and the name of @Override here.
+^
+ReflowedDocumentation.java:20: warning: [line-length] The line is 81 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+ * <h2>A heading that is far too long to fit within the limit of this sample</h2>
+^
+ReflowedDocumentation.java:27: warning: [line-length] The line is 96 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+ *     int kept = "a code tag that spans lines and holds a line longer than the limit".length();
+^
+ReflowedDocumentation.java:33: warning: [line-length] The line is 92 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+     *A count whose documentation needs a space after its star and is too long for the line.
+^
+ReflowedDocumentation.java:38: warning: [line-length] The line is 88 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+     * Returns the value for a key, rewrapped because its first line is too long to fit.
+^
+ReflowedDocumentation.java:40: warning: [line-length] The line is 95 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+     * @param key the key whose value is looked up in the table of values that this class keeps
+^
+MarkdownDocumentation.java:3: warning: [line-length] The line is 87 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+/// Markdown documentation is rewrapped between words, as traditional documentation is.
+^
+MarkdownDocumentation.java:4: warning: [line-length] The line is 68 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+/// A long line that ends in the middle of a phrase continues on the
+^
+MarkdownDocumentation.java:7: warning: [line-length] The line is 86 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+/// - A list item whose text is too long continues aligned under the text of its item.
+^
+MarkdownDocumentation.java:10: warning: [line-length] The line is 121 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+/// Code spans such as `map.getOrDefault(key, fallback)` and links such as [the map interface][java.util.Map] stay whole.
+^
+MarkdownDocumentation.java:12: warning: [line-length] The line is 75 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+/// # A heading that is far too long to fit within the limit of this sample
+^
+MarkdownDocumentation.java:14: warning: [line-length] The line is 71 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+/// | Column | Meaning of the column in this table, which is too long |
+^
+MarkdownDocumentation.java:17: warning: [line-length] The line is 81 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+///     int indented = "indented code is kept exactly as written in the example";
+^
+MarkdownDocumentation.java:26: warning: [line-length] The line is 90 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+    /// @param key the key whose value is looked up in the table that this class maintains
+^
+MarkdownDocumentation.java:27: warning: [line-length] The line is 92 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+    /// @return the value that the table holds for the key, or the fallback when it has none
+^
+MarkdownDocumentation.java:34: warning: [line-length] The line is 79 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+    /// @param key the key, which a description that continues on a second line
+^
+MarkdownDocumentation.java:35: warning: [line-length] The line is 83 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+    ///     explains, and whose first line is too long for the limit of this sample
+^
+MarkdownDocumentation.java:36: warning: [line-length] The line is 99 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+    /// @return the fallback value of the table, or the empty string when the table has no fallback
+^
+PlainComments.java:5: warning: [line-length] The line is 85 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+    // A run of line comments is rewrapped when one of its lines is too long, and the
+^
+PlainComments.java:11: warning: [line-length] The line is 90 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+     * A block comment with stars is rewrapped the same way, keeping its margin and stars.
+^
+PlainComments.java:16: warning: [line-length] The line is 97 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+       A block comment without stars keeps its own indentation when its long lines are rewrapped.
+^
+PlainComments.java:20: warning: [line-length] The line is 88 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+    // - A list item in a line comment continues under its own text when it is too long.
+^
+PlainComments.java:24: warning: [line-length] The line is 86 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+    // int commented = compute(first, second, third, fourth, and more arguments here);
+^
+PlainComments.java:28: warning: [line-length] The line is 80 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+    // Name      Value    Description of the column that makes this row too long
+^
+PlainComments.java:32: warning: [line-length] The line is 89 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+    // noinspection unused because the inspection would otherwise flag this field forever
+^
+PlainComments.java:35: warning: [line-length] The line is 89 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+    // see Foo.bar(x), Baz#qux(y), Quux.zap(z), Map.ofEntries(entries) and ids_and_names.
+^
+PlainComments.java:38: warning: [line-length] The line is 90 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+    // The value \u00e9 is written as a Unicode escape, so the comment keeps its spelling.
+^
+PlainComments.java:41: warning: [line-length] The line is 87 columns long; the maximum is 64; comment text is not rewrapped: comment-reflow is off
+    /* A block comment that shares its line with both of its markers stays as it is. */
+^
+34 warnings
+2pih4j repair: 3 files, maximum line length 64, 0 repaired, 34 findings left.

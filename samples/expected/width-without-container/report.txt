@@ -1,0 +1,5 @@
+LeadingCommentWidth.java:1: warning: [line-length] The line is 87 columns long; the maximum is 54
+/* describes the type */ class LeadingCommentWidth { } // trailing comment remains here
+^
+1 warning
+2pih4j repair: 2 files, maximum line length 54, 1 repaired, 1 finding left.

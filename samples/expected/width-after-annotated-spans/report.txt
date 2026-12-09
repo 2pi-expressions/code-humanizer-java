@@ -1,0 +1,5 @@
+WidthChoices.java:47: warning: [line-length] The line is 66 columns long; the maximum is 46
+            ); // The counters reflect user-visible archived work.
+^
+1 warning
+2pih4j repair: 2 files, maximum line length 46, 2 repaired, 1 finding left.

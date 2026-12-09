@@ -1,0 +1,20 @@
+LongCommentAnchors.java:8: warning: [line-length] The line is 78 columns long; the maximum is 39
+                return path; // Keep this path until the catalogue is rebuilt.
+^
+LongCommentAnchors.java:12: warning: [line-length] The line is 61 columns long; the maximum is 39
+                ); // Only fallback labels need sanitization.
+^
+LongCommentAnchors.java:19: warning: [line-length] The line is 56 columns long; the maximum is 39
+        ); // Deliberate marker, preserve next to clean.
+^
+RetainedForms.java:8: warning: [line-length] The line is 62 columns long; the maximum is 39
+            primary, /* a note on the first of these arguments
+^
+RetainedForms.java:9: warning: [line-length] The line is 72 columns long; the maximum is 39
+                       that must stay attached to the first */ fallback,
+^
+RetainedForms.java:24: warning: [line-length] The line is 50 columns long; the maximum is 39
+            "very-long-prefix-added-by-the-caller"
+^
+6 warnings
+2pih4j repair: 2 files, maximum line length 39, 2 repaired, 6 findings left.

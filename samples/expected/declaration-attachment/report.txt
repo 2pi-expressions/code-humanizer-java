@@ -1,0 +1,23 @@
+ArrayBoundaries.java:10: warning: [array-type-style] Array brackets belong to the type, not to the name
+    int sizes[ /* dimension note */ ];
+        ^
+ArrayBoundaries.java:13: warning: [array-type-style] Array brackets belong to the type, not to the name
+    int[] offsets
+          ^
+ArrayBoundaries.java:17: warning: [array-type-style] Array brackets belong to the type, not to the name
+    void accept(String labels @Unit []) { }
+                       ^
+AttachedOverloads.java:3: warning: [overloads-together] The constructors follow each other; other members separate this one from the one before
+    AttachedOverloads() { }
+    ^
+AttachedOverloads.java:7: warning: [overloads-together] The overloads of 'copy' follow each other; other members separate this one from the one before
+    void copy(int amount) { } int untouched;
+    ^
+AttachedOverloads.java:10: warning: [overloads-together] The overloads of 'open' follow each other; other members separate this one from the one before
+    int version; void open(int flags) { }
+                 ^
+ConflictingImport.java:1: warning: [import-order] Imports are ordered: static imports first, then the others, each block in ASCII order of names, with one blank line between the blocks and none elsewhere
+import java.util.Map; /* The order comes from the environment. */ import java.util.List;
+^
+7 warnings
+2pih4j repair: 9 files, maximum line length 120, 6 repaired, 7 findings left.

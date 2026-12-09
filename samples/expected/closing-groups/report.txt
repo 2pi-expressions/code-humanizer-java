@@ -1,0 +1,5 @@
+SwitchCases.java:12: warning: [case-placement] A case label starts its line
+            case 0 -> 0; /* Definitions below may change. */ case 1 -> 1;
+                                                             ^
+1 warning
+2pih4j repair: 2 files, maximum line length 100, 2 repaired, 1 finding left.

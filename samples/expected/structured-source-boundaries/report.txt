@@ -1,0 +1,8 @@
+StructuredForms.java:26: warning: [array-type-style] Array brackets belong to the type, not to the name
+        int @Width [] shared[];
+                      ^
+StructuredForms.java:27: warning: [array-type-style] Array brackets belong to the type, not to the name
+        int @Width [] stacked[][];
+                      ^
+2 warnings
+2pih4j repair: 2 files, maximum line length 100, 2 repaired, 2 findings left.

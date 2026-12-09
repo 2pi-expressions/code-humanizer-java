@@ -1,0 +1,29 @@
+MarkdownBoundaries.java:16: warning: [line-length] The line is 84 columns long; the maximum is 64; comment text is not rewrapped: its line breaks carry structure
+/// <p>An HTML block in Markdown documentation is kept exactly as it is written.</p>
+^
+MarkdownBoundaries.java:18: warning: [line-length] The line is 85 columns long; the maximum is 64; comment text is not rewrapped: its line breaks carry structure
+/// An unclosed `code span keeps its line as written, however long that line is here.
+^
+MarkdownBoundaries.java:20: warning: [line-length] The line is 85 columns long; the maximum is 64; comment text is not rewrapped: its line breaks carry structure
+/// > A block quote line that is far too long to fit within the limit of this sample.
+^
+MarkdownDocumentation.java:15: warning: [line-length] The line is 75 columns long; the maximum is 64; comment text is not rewrapped: its line breaks carry structure
+/// # A heading that is far too long to fit within the limit of this sample
+^
+MarkdownDocumentation.java:17: warning: [line-length] The line is 71 columns long; the maximum is 64; comment text is not rewrapped: its line breaks carry structure
+/// | Column | Meaning of the column in this table, which is too long |
+^
+MarkdownDocumentation.java:20: warning: [line-length] The line is 81 columns long; the maximum is 64; comment text is not rewrapped: the line belongs to a code example
+///     int indented = "indented code is kept exactly as written in the example";
+^
+MarkdownWords.java:16: warning: [line-length] The line is 89 columns long; the maximum is 64; comment text is not rewrapped: the line belongs to a code example
+/// lines} is kept as written even though this first line of it is longer than the limit.
+^
+MarkdownWords.java:26: warning: [line-length] The line is 88 columns long; the maximum is 64; comment text is not rewrapped: its line breaks carry structure
+/// An unclosed [bracket keeps its line as written, however long that line becomes here.
+^
+MarkdownWords.java:27: warning: [line-length] The line is 87 columns long; the maximum is 64; comment text is not rewrapped: its line breaks carry structure
+/// An unclosed run of backticks at the end of a long line keeps the line as written ``
+^
+9 warnings
+2pih4j repair: 3 files, maximum line length 64, 3 repaired, 9 findings left.

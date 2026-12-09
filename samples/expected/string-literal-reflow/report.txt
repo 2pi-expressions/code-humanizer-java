@@ -1,0 +1,5 @@
+ReflowValues.java:92: warning: [line-length] The line is 131 columns long; the maximum is 64; no candidate break makes it fit
+    public static final String UNBREAKABLE = "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx";
+^
+1 warning
+2pih4j repair: 1 file, maximum line length 64, 1 repaired, 1 finding left.

@@ -1,0 +1,14 @@
+LineBreakChoices.java:6: warning: [line-length] The line is 85 columns long; the maximum is 53; no candidate break makes it fit
+    @Label("indivisible annotation value that cannot fit within fifty-three columns")
+^
+LineBreakChoices.java:8: warning: [line-length] The line is 110 columns long; the maximum is 53; no candidate break makes it fit
+        final String preserved = combine(key + "an indivisible Java literal whose spelling cannot be changed",
+^
+LineBreakChoices.java:27: warning: [line-length] The line is 67 columns long; the maximum is 53
+            /* a suffix marker that belongs to the value */ value);
+^
+LineBreakChoices.java:32: warning: [line-length] The line is 93 columns long; the maximum is 53; no candidate break makes it fit
+            key + key + key + key + key + key, // the repeated key identifies this collection
+^
+4 warnings
+2pih4j repair: 1 file, maximum line length 53, 1 repaired, 4 findings left.

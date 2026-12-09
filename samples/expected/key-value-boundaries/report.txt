@@ -1,0 +1,5 @@
+ContextFields.java:22: warning: [line-length] The line is 60 columns long; the maximum is 54; no candidate break makes it fit
+            1 + /* skip alignment through this comment */ 2,
+^
+1 warning
+2pih4j repair: 1 file, maximum line length 54, 1 repaired, 1 finding left.

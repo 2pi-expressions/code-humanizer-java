@@ -1,0 +1,5 @@
+WithoutTerminator.java:13: warning: [overloads-together] The overloads of 'result' follow each other; other members separate this one from the one before
+int result(int value) {
+^
+1 warning
+2pih4j repair: 2 files, maximum line length 120, 1 repaired, 1 finding left.

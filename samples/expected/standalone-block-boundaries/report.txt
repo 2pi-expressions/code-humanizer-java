@@ -1,0 +1,5 @@
+StandaloneBlocks.java:4: warning: [opening-delimiter] '{' ends the line of the code that introduces it
+    {
+    ^
+1 warning
+2pih4j repair: 1 file, maximum line length 100, 1 repaired, 1 finding left.

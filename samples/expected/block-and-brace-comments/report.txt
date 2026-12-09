@@ -1,0 +1,14 @@
+BracedBodyComments.java:10: warning: [multiline-body-braces] A multi-line if body must be a block; not repairable: code follows a comment on the body's line
+            trace(); /* the block comment belongs with trace */ else {
+            ^
+BracedBodyComments.java:15: warning: [multiline-body-braces] A multi-line if body must be a block; not repairable: a comment on a line of its own precedes else
+            trace();
+            ^
+BracedBodyComments.java:22: warning: [multiline-body-braces] A multi-line if body must be a block; not repairable: code follows the body on its line
+            trace(); next();
+            ^
+BracedBodyComments.java:38: warning: [multiline-body-braces] A multi-line loop body must be a block; not repairable: something follows the body on its line, outside its statement
+                    retry = false; /* belongs to the switch arm */
+                    ^
+4 warnings
+2pih4j repair: 2 files, maximum line length 120, 2 repaired, 4 findings left.

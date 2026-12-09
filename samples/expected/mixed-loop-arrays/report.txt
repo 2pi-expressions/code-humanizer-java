@@ -1,0 +1,11 @@
+LoopArrays.java:5: warning: [array-type-style] The variables of one declaration have the same array dimensions
+        for (int counter = 0, step[] = { 2 }; counter < step.length; counter++) {
+                              ^
+LoopArrays.java:5: warning: [single-declaration] Each variable has a declaration of its own
+        for (int counter = 0, step[] = { 2 }; counter < step.length; counter++) {
+                              ^
+LoopArrays.java:8: warning: [single-declaration] Each variable has a declaration of its own
+        for (int[] from = { 1 }, to = { 0 }; from[0] > to[0]; from[0]--) {
+                                 ^
+3 warnings
+2pih4j repair: 1 file, maximum line length 120, 1 repaired, 3 findings left.

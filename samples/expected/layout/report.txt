@@ -1,0 +1,11 @@
+CommentedHeaders.java:3: warning: [type-list-end] '{' begins its own line after a type list that spans lines, aligned with 'implements'
+    Runnable /* The last interface is required by the worker. */ {
+                                                                 ^
+TypeLists.java:12: warning: [top-level-type-name] A top-level type not named after its file, 'TypeLists', belongs in a file of its own
+abstract class Compact
+^
+TypeLists.java:16: warning: [top-level-type-name] A top-level type not named after its file, 'TypeLists', belongs in a file of its own
+abstract class Spread implements
+^
+3 warnings
+2pih4j repair: 5 files, maximum line length 100, 5 repaired, 3 findings left.

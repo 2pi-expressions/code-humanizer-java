@@ -1,0 +1,7 @@
+# Triage ledger for conformance discrepancies; see docs/specs/evaluation-harness.md.
+# One entry per line, seven fields separated by ' | ':
+#   entry | file | kind | rule | verdict | note | line
+# 'entry', 'file', 'kind', 'rule', and 'line' may be '*' to match anything. A 'line' starting with 're:' is a regular
+# expression that must match the whole trimmed line text. The note must not contain ' | '.
+# A 'line' starting with 'detail:' matches the discrepancy's detail instead, with the same '*' and 're:' forms.
+# Verdicts: REFERENCE_DEFECT, NEW_DEFECT, POLICY_DIFFERENCE, OPEN.

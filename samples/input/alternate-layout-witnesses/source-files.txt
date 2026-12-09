@@ -1,0 +1,6 @@
+annotated-long-lines/OperatorAnchors.java
+crowded-line-boundaries/CrowdedLines.java
+declaration-file-identities/ImportsInCompact.java
+documentation-lexical-boundaries/Bundle.java
+isolated-markers-close-together/SharedMarkers.java
+paragraph-and-marker-boundaries/ParagraphBoundaries.java

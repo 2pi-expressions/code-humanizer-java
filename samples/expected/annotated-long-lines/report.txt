@@ -1,0 +1,5 @@
+LongResources.java:28: warning: [line-length] The line is 73 columns long; the maximum is 58
+                destination, /* separator belongs to the last argument */
+^
+1 warning
+2pih4j repair: 3 files, maximum line length 58, 3 repaired, 1 finding left.

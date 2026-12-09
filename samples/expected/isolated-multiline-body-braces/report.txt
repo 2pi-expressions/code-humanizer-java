@@ -1,0 +1,17 @@
+BodyForms.java:62: warning: [multiline-body-braces] A multi-line if body must be a block; not repairable: a comment on a line of its own precedes else
+            note();
+            ^
+BodyForms.java:69: warning: [multiline-body-braces] A multi-line if body must be a block; not repairable: code follows a comment on the body's line
+            note(); /* Inline boundary. */ else {
+            ^
+BodyForms.java:74: warning: [multiline-body-braces] A multi-line if body must be a block; not repairable: code follows the body on its line
+            note(); note(7);
+            ^
+BodyForms.java:76: warning: [multiline-body-braces] A multi-line if body must be a block; not repairable: the body starts on its header's line
+        if (allowed) /* On the header's line. */ note(
+                                                 ^
+BodyForms.java:93: warning: [multiline-body-braces] A multi-line loop body must be a block; not repairable: something follows the body on its line, outside its statement
+            break repeat; // Keep this note outside a new block.
+            ^
+5 warnings
+2pih4j repair: 2 files, maximum line length 120, 2 repaired, 5 findings left.

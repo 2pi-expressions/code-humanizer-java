@@ -1,0 +1,11 @@
+LineEndings.java:1: warning: [line-length] The line is 19 columns long; the maximum is 18
+class LineEndings {
+^
+LineEndings.java:2: warning: [line-length] The line is 46 columns long; the maximum is 18; no candidate break makes it fit
+    String cr = "align point\r" + "until end";
+^
+LineEndings.java:3: warning: [line-length] The line is 46 columns long; the maximum is 18; no candidate break makes it fit
+    String lf = "align point\n" + "until end";
+^
+3 warnings
+2pih4j repair: 1 file, maximum line length 18, 0 repaired, 3 findings left.

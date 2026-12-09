@@ -1,0 +1,5 @@
+TranslatedArgumentLine.java:4: warning: [line-length] The line is 84 columns long; the maximum is 55
+            overlongFirstArgumentName, \u000a            overlongSecondArgumentName,
+^
+1 warning
+2pih4j repair: 1 file, maximum line length 55, 1 repaired, 1 finding left.

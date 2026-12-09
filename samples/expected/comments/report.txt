@@ -1,0 +1,5 @@
+TrailingComments.java:29: warning: [line-length] The line is 90 columns long; the maximum is 60
+        go(); // a remark far too long to fit on a line of its own at any indentation here
+^
+1 warning
+2pih4j repair: 3 files, maximum line length 60, 3 repaired, 1 finding left.

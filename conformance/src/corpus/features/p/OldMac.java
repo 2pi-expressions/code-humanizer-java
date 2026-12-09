@@ -1,0 +1,1 @@
+package p;class OldMac {    int value = 1;}

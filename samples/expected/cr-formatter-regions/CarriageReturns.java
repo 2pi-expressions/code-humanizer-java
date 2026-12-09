@@ -1,0 +1,1 @@
+class CarriageReturns {    int before = 1;    // @formatter:off    int preserved=2;    // @formatter:on    int after = 3;}

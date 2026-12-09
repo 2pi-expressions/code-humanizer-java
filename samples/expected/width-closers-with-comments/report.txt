@@ -1,0 +1,23 @@
+ClosingComments.java:1: warning: [line-length] The line is 23 columns long; the maximum is 22
+class ClosingComments {
+^
+ClosingComments.java:7: warning: [line-length] The line is 23 columns long; the maximum is 22
+                alpha()
+^
+ClosingComments.java:8: warning: [line-length] The line is 25 columns long; the maximum is 22
+                + gamma()
+^
+ClosingComments.java:9: warning: [line-length] The line is 38 columns long; the maximum is 22
+            ) /* keep with adjust */);
+^
+ClosingComments.java:17: warning: [line-length] The line is 23 columns long; the maximum is 22
+                alpha()
+^
+ClosingComments.java:18: warning: [line-length] The line is 25 columns long; the maximum is 22
+                + gamma()
+^
+ClosingComments.java:19: warning: [line-length] The line is 30 columns long; the maximum is 22
+            ) /* together */);
+^
+7 warnings
+2pih4j repair: 1 file, maximum line length 22, 1 repaired, 7 findings left.

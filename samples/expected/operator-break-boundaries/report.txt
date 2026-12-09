@@ -1,0 +1,5 @@
+ExpressionComments.java:24: warning: [operator-line] '+' at a line break begins the line after it
+            + /* keep this note before the adjustment */
+            ^
+1 warning
+2pih4j repair: 1 file, maximum line length 120, 1 repaired, 1 finding left.

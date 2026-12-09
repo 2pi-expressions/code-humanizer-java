@@ -1,0 +1,15 @@
+# These files test the exact source representation of line terminators.
+input/remove-final-terminator/CrLf.java -text
+input/remove-final-terminator/CrOnly.java -text
+input/javadoc-tag-layout-safety/MixedDocLineEndings.java -text
+expected/javadoc-tag-layout-safety/MixedDocLineEndings.java -text
+input/declaration-attachment/TerminalType.java -text
+expected/declaration-attachment/TerminalType.java -text
+input/cr-formatter-regions/CarriageReturns.java -text
+expected/cr-formatter-regions/CarriageReturns.java -text
+input/pair-boundary-preservation/CarriageReturnPairs.java -text
+expected/pair-boundary-preservation/CarriageReturnPairs.java -text
+input/comments-and-keywords-cr/CarriageControl.java -text
+expected/comments-and-keywords-cr/CarriageControl.java -text
+input/bracing-physical-comments/CarriageInBodyComment.java -text
+expected/bracing-physical-comments/CarriageInBodyComment.java -text

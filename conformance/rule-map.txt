@@ -1,0 +1,3 @@
+# A reference checker's rule and its mapping: a rule id of this implementation, 'policy' (reported, never
+# compared), or 'unmigrated' (compared once its rule exists). It applies only to a run with a checker named
+# 'reference'; see docs/specs/evaluation-harness.md.

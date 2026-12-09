@@ -1,0 +1,14 @@
+DeclarationSpans.java:1: warning: [annotation-line] An annotation spread across lines has its first and last lines to itself
+public \u000a @SpacedNames(
+              ^
+DeclarationSpans.java:4: warning: [array-type-style] Array brackets belong to the type, not to the name
+    int amounts /* This annotation applies to the name. */ [] = {1, 2};
+        ^
+DeclarationSpans.java:6: warning: [single-declaration] Each variable has a declaration of its own
+    int first = 1, second = 2; // The numbers are selected together.
+                   ^
+DeclarationSpans.java:13: warning: [overloads-together] The overloads of 'result' follow each other; other members separate this one from the one before
+        finishes before the other result method. */ void result(int size) {}
+                                                    ^
+4 warnings
+2pih4j repair: 2 files, maximum line length 120, 2 repaired, 4 findings left.

@@ -1,0 +1,143 @@
+NestedArrayKinds.java:4: warning: [line-length] The line is 24 columns long; the maximum is 20
+class NestedArrayKinds {
+^
+NestedArrayKinds.java:5: warning: [line-length] The line is 33 columns long; the maximum is 20; no candidate break makes it fit
+    @Target(ElementType.TYPE_USE)
+^
+NestedArrayKinds.java:6: warning: [line-length] The line is 26 columns long; the maximum is 20
+    @interface Dimension {
+^
+NestedArrayKinds.java:11: warning: [line-length] The line is 29 columns long; the maximum is 20; no candidate break makes it fit
+            final int base=0;
+^
+NestedArrayKinds.java:15: warning: [line-length] The line is 58 columns long; the maximum is 20; no candidate break makes it fit
+    int[][] @Dimension [] create(int size) @Dimension [] {
+^
+NestedArrayKinds.java:16: warning: [line-length] The line is 79 columns long; the maximum is 20; no candidate break makes it fit
+        var result=new int @Dimension [size][size] @Dimension [] @Dimension [];
+^
+NestedArrayKinds.java:29: warning: [line-length] The line is 67 columns long; the maximum is 20; no candidate break makes it fit
+                final int first=1, spare @Dimension [] = { first };
+^
+NestedArrayKinds.java:30: warning: [line-length] The line is 22 columns long; the maximum is 20
+                break;
+^
+NestedArrayKinds.java:32: warning: [line-length] The line is 22 columns long; the maximum is 20
+                break;
+^
+NestedArrayKinds.java:36: warning: [line-length] The line is 66 columns long; the maximum is 20; no candidate break makes it fit
+    private int left[], right @Dimension [], across[][] = {{ 1 }};
+^
+AdjacentAnnotations.java:4: warning: [line-length] The line is 27 columns long; the maximum is 20
+class AdjacentAnnotations {
+^
+AdjacentAnnotations.java:5: warning: [line-length] The line is 56 columns long; the maximum is 20; no candidate break makes it fit
+    @Target({ ElementType.FIELD, ElementType.TYPE_USE })
+^
+AdjacentAnnotations.java:6: warning: [line-length] The line is 39 columns long; the maximum is 20; no candidate break makes it fit
+    @interface Note { String value(); }
+^
+AdjacentAnnotations.java:8: warning: [line-length] The line is 29 columns long; the maximum is 20
+    @Deprecated \u000a @Note(
+^
+AdjacentAnnotations.java:9: warning: [line-length] The line is 49 columns long; the maximum is 20
+        "first marker already starts a Java line"
+^
+AdjacentAnnotations.java:13: warning: [line-length] The line is 29 columns long; the maximum is 20
+    @Deprecated \u000a @Note(
+^
+AdjacentAnnotations.java:14: warning: [line-length] The line is 41 columns long; the maximum is 20
+        "only the last boundary can move"
+^
+AdjacentAnnotations.java:17: warning: [line-length] The line is 22 columns long; the maximum is 20
+    @Deprecated @Note(
+^
+AdjacentAnnotations.java:18: warning: [line-length] The line is 42 columns long; the maximum is 20
+        "only the first boundary can move"
+^
+AdjacentAnnotations.java:22: warning: [line-length] The line is 39 columns long; the maximum is 20; no candidate break makes it fit
+    final static public int shared = 9;
+^
+AdjacentAnnotations.java:23: warning: [line-length] The line is 47 columns long; the maximum is 20; no candidate break makes it fit
+    final \u0073tatic public int preserved = 3;
+^
+module-info.java:1: warning: [line-length] The line is 29 columns long; the maximum is 20
+@java.lang.SuppressWarnings({
+^
+module-info.java:2: warning: [line-length] The line is 23 columns long; the maximum is 20
+    "module", "doclint"
+^
+module-info.java:5: warning: [line-length] The line is 33 columns long; the maximum is 20
+   open module fixture.archives {
+^
+module-info.java:7: warning: [line-length] The line is 28 columns long; the maximum is 20
+   exports fixture.archives;
+^
+AnnotationsAtEdges.java:1: warning: [line-length] The line is 26 columns long; the maximum is 20
+class AnnotationsAtEdges {
+^
+AnnotationsAtEdges.java:2: warning: [line-length] The line is 42 columns long; the maximum is 20; no candidate break makes it fit
+    @interface Command { String value(); }
+^
+AnnotationsAtEdges.java:3: warning: [line-length] The line is 41 columns long; the maximum is 20; no candidate break makes it fit
+    @interface Setup { Command value(); }
+^
+AnnotationsAtEdges.java:7: warning: [line-length] The line is 24 columns long; the maximum is 20; no candidate break makes it fit
+    ) void compile() { }
+^
+AnnotationsAtEdges.java:9: warning: [line-length] The line is 25 columns long; the maximum is 20
+    @Deprecated @Command(
+^
+AnnotationsAtEdges.java:12: warning: [line-length] The line is 22 columns long; the maximum is 20
+    void archive() { }
+^
+AnnotationsAtEdges.java:14: warning: [line-length] The line is 25 columns long; the maximum is 20
+    @Deprecated @Command(
+^
+AnnotationsAtEdges.java:16: warning: [line-length] The line is 24 columns long; the maximum is 20; no candidate break makes it fit
+    ) void publish() { }
+^
+DeclaratorComment.java:1: warning: [line-length] The line is 25 columns long; the maximum is 20
+class DeclaratorComment {
+^
+DeclaratorComment.java:2: warning: [line-length] The line is 26 columns long; the maximum is 20
+    int first, lineBroken[
+^
+DeclaratorComment.java:3: warning: [line-length] The line is 29 columns long; the maximum is 20; no candidate break makes it fit
+        ] = { 1 }, remaining;
+^
+DeclaratorComment.java:4: warning: [line-length] The line is 58 columns long; the maximum is 20; no candidate break makes it fit
+    int plain, before/* keeps its declarator */[] = { 2 };
+^
+DeclaratorComment.java:5: warning: [line-length] The line is 40 columns long; the maximum is 20
+    int a[], b[]; // this describes both
+^
+DeclaratorComment.java:7: warning: [line-length] The line is 56 columns long; the maximum is 20; no candidate break makes it fit
+    int pick() { return 0; } int outside() { return 7; }
+^
+TypeLists.java:6: warning: [line-length] The line is 96 columns long; the maximum is 20; comment text is not rewrapped: its comment markers or margins keep it from being rewrapped
+/** Type lists: on one line, compact, and spread, where the body's brace begins its own line. */
+^
+TypeLists.java:7: warning: [line-length] The line is 65 columns long; the maximum is 20; no candidate break makes it fit
+abstract class TypeLists implements Closeable, Iterable<String> {
+^
+TypeLists.java:10: warning: [line-length] The line is 22 columns long; the maximum is 20
+abstract class Compact
+^
+TypeLists.java:18: warning: [line-length] The line is 32 columns long; the maximum is 20; no candidate break makes it fit
+abstract class Spread implements
+^
+TypeLists.java:23: warning: [line-length] The line is 25 columns long; the maximum is 20
+    abstract void close()
+^
+TypeLists.java:24: warning: [line-length] The line is 27 columns long; the maximum is 20; no candidate break makes it fit
+        throws IOException,
+^
+TypeLists.java:25: warning: [line-length] The line is 30 columns long; the maximum is 20
+        IllegalStateException;
+^
+TypeLists.java:30: warning: [line-length] The line is 31 columns long; the maximum is 20
+        IllegalStateException {
+^
+47 warnings
+2pih4j repair: 7 files, maximum line length 20, 6 repaired, 47 findings left.

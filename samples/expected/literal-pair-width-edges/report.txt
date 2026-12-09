@@ -1,0 +1,5 @@
+LiteralRows.java:29: warning: [key-value-pairs] When a key-value list spans lines, each pair is on a line of its own, with the values aligned
+            2, text /* ends the earlier value */
+            ^
+1 warning
+2pih4j repair: 1 file, maximum line length 45, 1 repaired, 1 finding left.

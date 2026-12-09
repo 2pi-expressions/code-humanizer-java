@@ -1,0 +1,5 @@
+DispatchComments.java:8: warning: [line-length] The line is 70 columns long; the maximum is 68
+        confirm(); /* Keep the explanation with the confirmation call,
+^
+1 warning
+2pih4j repair: 3 files, maximum line length 68, 3 repaired, 1 finding left.

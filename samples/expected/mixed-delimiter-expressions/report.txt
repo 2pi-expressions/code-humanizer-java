@@ -1,0 +1,5 @@
+CompetingBreaks.java:37: warning: [line-length] The line is 69 columns long; the maximum is 57
+                channel, /* this comment stays with the first term */
+^
+1 warning
+2pih4j repair: 1 file, maximum line length 57, 1 repaired, 1 finding left.

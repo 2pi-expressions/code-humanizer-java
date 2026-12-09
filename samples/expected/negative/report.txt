@@ -1,0 +1,15 @@
+ControlCharacters.java:2: warning: [literal-control-character] A literal spells control characters as escapes: \t
+    String tab = "a	b";
+                 ^
+MissingBrace.java:3: error: reached end of file while parsing
+        go();
+             ^
+NotJava.java:1: error: class, interface, annotation type, enum, record, method or field expected
+This is not Java at all.
+^
+Unparsable.java:3: error: not a statement
+        int = ;
+        ^
+3 errors
+1 warning
+2pih4j repair: 11 files, maximum line length 80, 5 repaired, 1 finding left, 3 not read.

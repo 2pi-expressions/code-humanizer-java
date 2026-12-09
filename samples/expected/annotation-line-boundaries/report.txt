@@ -1,0 +1,14 @@
+AdjacentAnnotations.java:8: warning: [annotation-line] An annotation spread across lines has its first and last lines to itself
+    @Deprecated \u000a @Note(
+                       ^
+AdjacentAnnotations.java:12: warning: [annotation-line] An annotation spread across lines has its first and last lines to itself
+    @Deprecated \u000a @Note(
+                       ^
+AdjacentAnnotations.java:18: warning: [annotation-line] An annotation spread across lines has its first and last lines to itself
+    @Note(
+    ^
+AdjacentAnnotations.java:23: warning: [modifier-order] Modifiers follow the customary order: public static final
+    final \u0073tatic public int preserved = 3;
+    ^
+4 warnings
+2pih4j repair: 1 file, maximum line length 120, 1 repaired, 4 findings left.

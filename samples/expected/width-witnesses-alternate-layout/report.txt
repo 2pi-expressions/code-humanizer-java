@@ -1,0 +1,23 @@
+MarkerGroups.java:17: warning: [line-length] The line is 59 columns long; the maximum is 38
+        ) /* the selection is logged before being stored */
+^
+MarkerGroups.java:30: warning: [line-length] The line is 52 columns long; the maximum is 38; no candidate break makes it fit
+        return keep( /* attached to input */ input +
+^
+CarriageControl.java:7: warning: [line-length] The line is 50 columns long; the maximum is 38
+            note(); /* comment about the last case
+^
+CarriageControl.java:8: warning: [line-length] The line is 40 columns long; the maximum is 38; comment text is not rewrapped: its comment markers or margins keep it from being rewrapped
+                       continues here */
+^
+CarriageControl.java:11: warning: [line-length] The line is 52 columns long; the maximum is 38
+            note(); /* keep following the expression
+^
+CarriageControl.java:12: warning: [line-length] The line is 60 columns long; the maximum is 38; comment text is not rewrapped: its comment markers or margins keep it from being rewrapped
+                       while preserving the physical line */
+^
+PatternCondition.java:22: warning: [line-length] The line is 58 columns long; the maximum is 38; no candidate break makes it fit
+        return input instanceof Level(\u005f /* note */ );
+^
+7 warnings
+2pih4j repair: 6 files, maximum line length 38, 4 repaired, 7 findings left.

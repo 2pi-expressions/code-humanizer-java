@@ -1,0 +1,11 @@
+EmptyBodies.java:2: warning: [empty-block] An empty block holds at least a comment that says why it is empty
+    EmptyBodies() {}
+                  ^
+EmptyBodies.java:5: warning: [empty-block] An empty block holds at least a comment that says why it is empty
+    static {}
+           ^
+EmptyBodies.java:17: warning: [empty-block] An empty block holds at least a comment that says why it is empty
+        if (condition) {}
+                       ^
+3 warnings
+2pih4j repair: 1 file, maximum line length 80, 1 repaired, 3 findings left.

@@ -1,0 +1,1 @@
+class JoinedFields { int first, second; }

@@ -1,0 +1,23 @@
+Declarations.java:7: warning: [single-declaration] Each variable has a declaration of its own
+    int[] a, b;
+             ^
+Declarations.java:10: warning: [single-declaration] Each variable has a declaration of its own
+    long e = 10L, f = 0xFFL, g = 3L, h = 7;
+                  ^
+Declarations.java:10: warning: [single-declaration] Each variable has a declaration of its own
+    long e = 10L, f = 0xFFL, g = 3L, h = 7;
+                             ^
+Declarations.java:10: warning: [single-declaration] Each variable has a declaration of its own
+    long e = 10L, f = 0xFFL, g = 3L, h = 7;
+                                     ^
+Imports.java:6: warning: [star-import] An import names what it imports; star imports are not allowed
+import java.util.*;
+^
+Overloads.java:15: warning: [overloads-together] The overloads of 'run' follow each other; other members separate this one from the one before
+    void run(int count) {
+    ^
+Overloads.java:18: warning: [overloads-together] The constructors follow each other; other members separate this one from the one before
+    Overloads(int size) {
+    ^
+7 warnings
+2pih4j repair: 3 files, maximum line length 100, 3 repaired, 7 findings left.

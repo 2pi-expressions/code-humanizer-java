@@ -1,0 +1,20 @@
+WidthCommentAnchors.java:4: warning: [line-length] The line is 91 columns long; the maximum is 42
+    int separate;\u000a        // A comment after a translated newline must stay behind it.
+^
+WidthCommentAnchors.java:6: warning: [line-length] The line is 86 columns long; the maximum is 42
+    int existing; /** The documentation of the next declaration must stay attached. */
+^
+WidthCommentAnchors.java:9: warning: [line-length] The line is 46 columns long; the maximum is 42; comment text is not rewrapped: its comment markers or margins keep it from being rewrapped
+    /* The argument starts on an unusual line,
+^
+WidthCommentAnchors.java:10: warning: [line-length] The line is 77 columns long; the maximum is 42
+       but the comment on the closing marker belongs to it. */ int inside = (
+^
+WidthCommentAnchors.java:12: warning: [line-length] The line is 45 columns long; the maximum is 42
+    ); // use the default limit for this zone
+^
+WidthCommentAnchors.java:15: warning: [line-length] The line is 78 columns long; the maximum is 42; no candidate break makes it fit
+        work(0); /* keep here */ work(1); // preserve both comment attachments
+^
+6 warnings
+2pih4j repair: 1 file, maximum line length 42, 1 repaired, 6 findings left.

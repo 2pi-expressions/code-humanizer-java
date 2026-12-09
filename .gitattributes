@@ -1,0 +1,18 @@
+* text=auto
+*.md text eol=lf
+*.java text eol=lf
+*.kts text eol=lf
+*.json text eol=lf
+*.sh text eol=lf
+*.bat -text
+
+# The feature corpus deliberately exercises CRLF, CR, mixed endings and byte-order marks.
+conformance/src/corpus/features/** -text
+# These fixtures carry deliberate line endings that are part of their checked behavior.
+samples/input/negative/CrLf.java -text
+samples/expected/negative/CrLf.java -text
+samples/input/carriage-return-pair-separators/CommentedCommas.java -text
+samples/expected/carriage-return-pair-separators/CommentedCommas.java -text
+samples/input/comment-reflow-plain/CarriedRun.java -text
+samples/expected/comment-reflow-plain/CarriedRun.java -text
+syntax/src/test/fixtures/positions/PositionsCrlf.java -text

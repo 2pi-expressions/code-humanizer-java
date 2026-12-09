@@ -1,0 +1,5 @@
+ImportCommentIndent.java:2: warning: [import-separation] A blank line separates the imports from the first top-level type and its leading comments
+ Details about the package layout. */ /** Why this ordering matters. */
+                                      ^
+1 warning
+2pih4j repair: 1 file, maximum line length 72, 0 repaired, 1 finding left.

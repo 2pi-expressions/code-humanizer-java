@@ -1,0 +1,5 @@
+BranchComments.java:22: warning: [multiline-body-braces] A multi-line loop body must be a block; not repairable: something follows the body on its line, outside its statement
+            break retry; // explains the transfer
+            ^
+1 warning
+2pih4j repair: 1 file, maximum line length 120, 1 repaired, 1 finding left.

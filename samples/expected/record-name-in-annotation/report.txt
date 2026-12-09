@@ -1,0 +1,5 @@
+RecurringName.java:5: warning: [javadoc-tags] The documentation comment has no '@param value' tag
+/**
+^
+1 warning
+2pih4j repair: 1 file, maximum line length 120, 0 repaired, 1 finding left.

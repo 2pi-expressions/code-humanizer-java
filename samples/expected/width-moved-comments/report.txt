@@ -1,0 +1,5 @@
+AnnotationComments.java:4: warning: [line-length] The line is 66 columns long; the maximum is 52; no candidate break makes it fit
+    @Deprecated /* definition stays attached */ @ToolName("short")
+^
+1 warning
+2pih4j repair: 2 files, maximum line length 52, 2 repaired, 1 finding left.

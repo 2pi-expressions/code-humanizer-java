@@ -1,0 +1,8 @@
+TranslatedWidth.java:34: warning: [line-length] The line is 58 columns long; the maximum is 48
+    @Deprecated /* Keep with the annotation. */ int value;
+^
+TranslatedWidth.java:39: warning: [line-length] The line is 77 columns long; the maximum is 48
+class Delivery /* Keep with the header. */ implements First, Second, Third {}
+^
+2 warnings
+2pih4j repair: 1 file, maximum line length 48, 1 repaired, 2 findings left.

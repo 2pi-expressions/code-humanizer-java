@@ -1,0 +1,53 @@
+LiteralBoundaries.java:9: warning: [line-length] The line is 28 columns long; the maximum is 26
+    final String tabular = (
+^
+LiteralBoundaries.java:10: warning: [literal-control-character] A literal spells control characters as escapes: \t
+        "first	second"
+        ^
+LiteralBoundaries.java:13: warning: [line-length] The line is 28 columns long; the maximum is 26
+    final String printer = (
+^
+LiteralBoundaries.java:14: warning: [literal-control-character] A literal spells control characters as escapes: \f
+        "pagebreak"
+        ^
+LiteralBoundaries.java:17: warning: [line-length] The line is 27 columns long; the maximum is 26
+    final String editor = (
+^
+LiteralBoundaries.java:18: warning: [literal-control-character] A literal spells control characters as escapes: \b
+        "removeprevious"
+        ^
+LiteralBoundaries.java:21: warning: [line-length] The line is 30 columns long; the maximum is 26
+    final String delimiter = (
+^
+LiteralBoundaries.java:22: warning: [literal-control-character] A literal spells control characters as escapes: \u001f
+        "columnseparator"
+        ^
+LiteralBoundaries.java:25: warning: [literal-control-character] A literal spells control characters as escapes: \t
+    final char tab = '	';
+                     ^
+LiteralBoundaries.java:27: warning: [line-length] The line is 27 columns long; the maximum is 26
+    LiteralBoundaries() { }
+^
+LiteralBoundaries.java:31: warning: [empty-block] An empty block holds at least a comment that says why it is empty
+        () -> {}
+              ^
+LiteralBoundaries.java:46: warning: [line-length] The line is 30 columns long; the maximum is 26
+                    selector--
+^
+QuotedRows.java:35: warning: [line-length] The line is 31 columns long; the maximum is 26
+    String operatorByItself = (
+^
+QuotedRows.java:51: warning: [line-length] The line is 29 columns long; the maximum is 26
+    String commentAtBreak = (
+^
+QuotedRows.java:52: warning: [line-length] The line is 39 columns long; the maximum is 26
+        "first" /* preserve the comment
+^
+QuotedRows.java:53: warning: [line-length] The line is 38 columns long; the maximum is 26
+        at this boundary */ + "second"
+^
+QuotedRows.java:56: warning: [line-length] The line is 28 columns long; the maximum is 26
+    String escapedQuotes = (
+^
+17 warnings
+2pih4j repair: 2 files, maximum line length 26, 2 repaired, 17 findings left.

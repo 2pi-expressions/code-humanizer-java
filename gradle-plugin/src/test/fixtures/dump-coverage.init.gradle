@@ -1,0 +1,29 @@
+import javax.inject.Inject
+import org.gradle.api.invocation.Gradle
+import org.gradle.api.services.BuildService
+import org.gradle.api.services.BuildServiceParameters
+import org.gradle.build.event.BuildEventsListenerRegistry
+import org.gradle.tooling.events.FinishEvent
+import org.gradle.tooling.events.OperationCompletionListener
+
+// TestKit retains its daemon. Flush it when this build's event service closes, including on cache reuse.
+abstract class CoverageRecorder implements BuildService<BuildServiceParameters.None>, OperationCompletionListener, AutoCloseable {
+    void onFinish(FinishEvent ignored) {}
+
+    void close() {
+        def runtime = ClassLoader.systemClassLoader.loadClass('org.jacoco.agent.rt.RT')
+        def agent = runtime.getMethod('getAgent').invoke(null)
+        runtime.classLoader.loadClass('org.jacoco.agent.rt.IAgent').getMethod('dump', boolean).invoke(agent, true)
+    }
+}
+
+abstract class CoverageFixturePlugin implements Plugin<Gradle> {
+    @Inject
+    abstract BuildEventsListenerRegistry getBuildEvents()
+
+    void apply(Gradle gradle) {
+        buildEvents.onTaskCompletion(gradle.sharedServices.registerIfAbsent('recordHumanizerCoverage', CoverageRecorder) {})
+    }
+}
+
+apply plugin: CoverageFixturePlugin

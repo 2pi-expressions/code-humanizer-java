@@ -1,0 +1,18 @@
+# SPDX-FileCopyrightText: 2026 The Code Humanizer for Java Authors
+#
+# SPDX-License-Identifier: Apache-2.0
+
+# Formatting settings for the Java Humanizer project.
+max-line-length: 120
+continuation: 0
+blank-lines: empty
+
+# In 2π Java source, log and LOG are DiagLogger receivers. Standalone Humanizer has no such defaults.
+key-value-methods: log.with,LOG.with
+
+# Existing documentation must name every declared parameter, type parameter, and thrown exception.
+javadoc-tags: on
+check-overloads: off
+
+# Wrap long constant diagnostics and examples at readable text boundaries.
+string-literal-reflow: on

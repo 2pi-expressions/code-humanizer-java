@@ -1,0 +1,26 @@
+CrowdedLines.java:9: warning: [line-length] The line is 73 columns long; the maximum is 72
+            + "a long first part of one line that cannot be abbreviated",
+^
+Bundle.java:1: warning: [javadoc-tags] The documentation comment has no '@param count' tag
+/**
+^
+Bundle.java:24: warning: [top-level-type-name] A top-level type not named after its file, 'Bundle', belongs in a file of its own
+record EmptyResult() {}
+^
+Bundle.java:26: warning: [top-level-type-name] A top-level type not named after its file, 'Bundle', belongs in a file of its own
+@java.lang.annotation.Target(
+^
+Bundle.java:34: warning: [top-level-type-name] A top-level type not named after its file, 'Bundle', belongs in a file of its own
+class MixedMargins {
+^
+SharedMarkers.java:33: warning: [list-element-line] When a list's elements span lines, each element starts its own line
+        return sum(\u000a sum(
+                          ^
+SharedMarkers.java:33: warning: [markers-close-together] Blocks opened on this line close on 2 different lines; they close together
+        return sum(\u000a sum(
+                             ^
+ParagraphBoundaries.java:5: warning: [single-declaration] Each variable has a declaration of its own
+    int open, closed;
+              ^
+8 warnings
+2pih4j repair: 6 files, maximum line length 72, 5 repaired, 8 findings left.

@@ -1,0 +1,56 @@
+WidthCascade.java:7: warning: [line-length] The line is 44 columns long; the maximum is 38; no candidate break makes it fit
+        return adjust(1_234_567_890_123_456L
+^
+WidthCascade.java:8: warning: [line-length] The line is 43 columns long; the maximum is 38
+            + adjust(1_234_567_890_123_456L
+^
+WidthCascade.java:9: warning: [line-length] The line is 43 columns long; the maximum is 38
+            + adjust(1_234_567_890_123_456L
+^
+WidthCascade.java:10: warning: [line-length] The line is 43 columns long; the maximum is 38
+            + adjust(1_234_567_890_123_456L
+^
+WidthCascade.java:11: warning: [line-length] The line is 43 columns long; the maximum is 38
+            + adjust(1_234_567_890_123_456L
+^
+WidthCascade.java:12: warning: [line-length] The line is 43 columns long; the maximum is 38
+            + adjust(1_234_567_890_123_456L
+^
+WidthCascade.java:13: warning: [line-length] The line is 43 columns long; the maximum is 38
+            + adjust(1_234_567_890_123_456L
+^
+WidthCascade.java:14: warning: [line-length] The line is 43 columns long; the maximum is 38
+            + adjust(1_234_567_890_123_456L
+^
+WidthCascade.java:15: warning: [line-length] The line is 43 columns long; the maximum is 38
+            + adjust(1_234_567_890_123_456L
+^
+WidthCascade.java:16: warning: [line-length] The line is 43 columns long; the maximum is 38
+            + adjust(1_234_567_890_123_456L
+^
+WidthCascade.java:17: warning: [line-length] The line is 43 columns long; the maximum is 38
+            + adjust(1_234_567_890_123_456L
+^
+WidthCascade.java:18: warning: [line-length] The line is 43 columns long; the maximum is 38
+            + adjust(1_234_567_890_123_456L
+^
+WidthCascade.java:19: warning: [line-length] The line is 43 columns long; the maximum is 38
+            + adjust(1_234_567_890_123_456L
+^
+WidthCascade.java:20: warning: [line-length] The line is 43 columns long; the maximum is 38
+            + adjust(1_234_567_890_123_456L
+^
+WidthCascade.java:21: warning: [line-length] The line is 43 columns long; the maximum is 38
+            + adjust(1_234_567_890_123_456L
+^
+WidthCascade.java:22: warning: [line-length] The line is 43 columns long; the maximum is 38
+            + adjust(1_234_567_890_123_456L
+^
+WidthCascade.java:23: warning: [line-length] The line is 43 columns long; the maximum is 38
+            + adjust(1_234_567_890_123_456L
+^
+WidthCascade.java:24: warning: [line-length] The line is 43 columns long; the maximum is 38
+            + adjust(1_234_567_890_123_456L
+^
+18 warnings
+2pih4j repair: 1 file, maximum line length 38, 0 repaired, 18 findings left.

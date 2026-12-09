@@ -1,0 +1,5 @@
+DocumentationFloors.java:6: warning: [line-length] The line is 49 columns long; the maximum is 48; comment text is not rewrapped: the line belongs to a code example
+ * <pre> sample text on a single HTML line </pre>
+^
+1 warning
+2pih4j repair: 1 file, maximum line length 48, 1 repaired, 1 finding left.

@@ -1,0 +1,3 @@
+class CrLf {
+  int a;
+}

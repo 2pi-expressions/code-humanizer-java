@@ -1,0 +1,8 @@
+RecomposedStrings.java:52: warning: [line-length] The line is 141 columns long; the maximum is 82; no candidate break makes it fit
+    public static final String UTILITY = "flex flex-col md:flex-row items-center justify-between gap-4 px-6 py-4 bg-white dark:bg-slate-900";
+^
+RecomposedStrings.java:67: warning: [line-length] The line is 110 columns long; the maximum is 82; no candidate break makes it fit
+        return "This prefix could be a prose sentence if it were independent of the run-time value." + suffix;
+^
+2 warnings
+2pih4j repair: 1 file, maximum line length 82, 1 repaired, 2 findings left.

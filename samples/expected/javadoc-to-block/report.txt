@@ -1,0 +1,5 @@
+ClosingDelimiter.java:1: warning: [javadoc-form] This Markdown comment contains text that would end a block documentation comment
+/// Shows the closing marker.
+^
+1 warning
+2pih4j repair: 3 files, maximum line length 100, 2 repaired, 1 finding left.

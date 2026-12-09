@@ -1,0 +1,26 @@
+LiteralBoundaries.java:5: warning: [literal-control-character] A literal spells control characters as escapes: \t
+    final String tabular = "first	second";
+                           ^
+LiteralBoundaries.java:6: warning: [literal-control-character] A literal spells control characters as escapes: \f
+    final String printer = "pagebreak";
+                           ^
+LiteralBoundaries.java:7: warning: [literal-control-character] A literal spells control characters as escapes: \b
+    final String editor = "removeprevious";
+                          ^
+LiteralBoundaries.java:8: warning: [literal-control-character] A literal spells control characters as escapes: \u001f
+    final String delimiter = "columnseparator";
+                             ^
+LiteralBoundaries.java:9: warning: [literal-control-character] A literal spells control characters as escapes: \t
+    final char tab = '	';
+                     ^
+LiteralBoundaries.java:11: warning: [empty-block] An empty block holds at least a comment that says why it is empty
+    LiteralBoundaries() { }
+                        ^
+LiteralBoundaries.java:12: warning: [empty-block] An empty block holds at least a comment that says why it is empty
+    void update() { }
+                  ^
+LiteralBoundaries.java:13: warning: [empty-block] An empty block holds at least a comment that says why it is empty
+    Runnable action = () -> {};
+                            ^
+8 warnings
+2pih4j repair: 3 files, maximum line length 120, 2 repaired, 8 findings left.

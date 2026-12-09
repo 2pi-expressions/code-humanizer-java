@@ -1,0 +1,38 @@
+ReflowAuto.java:23: warning: [line-length] The line is 118 columns long; the maximum is 68; no candidate break makes it fit
+    public static final String SQL = "select report name from available reports where the requested period is closed";
+^
+ReflowAuto.java:24: warning: [line-length] The line is 122 columns long; the maximum is 68; no candidate break makes it fit
+    public static final String MULTILINE_SQL = "SELECT requested display name\nFROM archived users with an active record";
+^
+ReflowAuto.java:25: warning: [line-length] The line is 158 columns long; the maximum is 68; no candidate break makes it fit
+    public static final String CONCAT_QUERY = "SELECT display_name FROM " + "the descriptive table that was created earlier for the current reporting period";
+^
+ReflowAuto.java:26: warning: [line-length] The line is 116 columns long; the maximum is 68; no candidate break makes it fit
+    public static final String SHELL = "echo open the report and verify that the balance matches the previous year";
+^
+ReflowAuto.java:27: warning: [line-length] The line is 119 columns long; the maximum is 68; no candidate break makes it fit
+    public static final String CODE = "transport.send(notification, destination) and record the final delivery status";
+^
+ReflowAuto.java:28: warning: [line-length] The line is 113 columns long; the maximum is 68; no candidate break makes it fit
+    public static final String JSON = "{\"status\":\"waiting for more information about the previous payment\"}";
+^
+ReflowAuto.java:29: warning: [line-length] The line is 114 columns long; the maximum is 68; no candidate break makes it fit
+    public static final String XML = "<notice>Please wait for confirmation from the billing department.</notice>";
+^
+ReflowAuto.java:30: warning: [line-length] The line is 118 columns long; the maximum is 68; no candidate break makes it fit
+    public static final String CONFIG = "owner: operations team for the west region\nstatus: waiting for next review";
+^
+ReflowAuto.java:31: warning: [line-length] The line is 136 columns long; the maximum is 68; no candidate break makes it fit
+    public static final String INDENTED = "notice heading for the report\r\n    This line is intentionally indented within the report.";
+^
+ReflowAuto.java:32: warning: [line-length] The line is 130 columns long; the maximum is 68; no candidate break makes it fit
+    public static final String TAB_INDENTED = "notice heading for the report\n\tThis line starts with a tab rather than a space.";
+^
+ReflowAuto.java:33: warning: [line-length] The line is 80 columns long; the maximum is 68; no candidate break makes it fit
+    public static final String UNCERTAIN_EXAMPLE_WITH_A_LONG_NAME = "Try again";
+^
+ReflowAuto.java:42: warning: [line-length] The line is 105 columns long; the maximum is 68; no candidate break makes it fit
+    public static final String SEMICOLON = "return the result of the calculation to the waiting caller;";
+^
+12 warnings
+2pih4j repair: 1 file, maximum line length 68, 1 repaired, 12 findings left.

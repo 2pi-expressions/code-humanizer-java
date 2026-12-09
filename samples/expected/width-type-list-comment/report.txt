@@ -1,0 +1,5 @@
+TypeListComment.java:4: warning: [line-length] The line is 63 columns long; the maximum is 35
+    java.io.Externalizable, /* comment stays with the separator
+^
+1 warning
+2pih4j repair: 1 file, maximum line length 35, 1 repaired, 1 finding left.

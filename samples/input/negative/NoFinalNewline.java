@@ -1,0 +1,3 @@
+class NoFinalNewline {
+  int a;
+}

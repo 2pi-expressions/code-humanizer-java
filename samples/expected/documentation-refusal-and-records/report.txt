@@ -1,0 +1,8 @@
+EmptyDocumentation.java:5: warning: [javadoc-shape] A line of a <pre> section has no '*', so the comment cannot be given its margin without changing its content
+    /**
+    ^
+GenericRecordTags.java:3: warning: [javadoc-tags] The documentation comment has no '@param value' tag
+/**
+^
+2 warnings
+2pih4j repair: 2 files, maximum line length 100, 0 repaired, 2 findings left.

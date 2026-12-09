@@ -1,0 +1,5 @@
+AnnotationDefaultWidth.java:8: warning: [line-length] The line is 84 columns long; the maximum is 55
+            "Retain this label when the widths of the surrounding arguments change."
+^
+1 warning
+2pih4j repair: 1 file, maximum line length 55, 1 repaired, 1 finding left.

@@ -1,0 +1,11 @@
+DeliveryLoop.java:14: warning: [multiline-body-braces] A multi-line if body must be a block; not repairable: a comment on a line of its own precedes else
+            deliver.accept(
+            ^
+DeliveryLoop.java:18: warning: [continuation-keyword] 'else' continues the statement before it, so it does not begin a line
+        else {
+        ^
+SeparatorComments.java:26: warning: [list-element-line] When a list's elements span lines, each separator ends its line
+            , 2
+            ^
+3 warnings
+2pih4j repair: 5 files, maximum line length 88, 3 repaired, 3 findings left.

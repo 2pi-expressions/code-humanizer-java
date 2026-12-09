@@ -1,0 +1,5 @@
+BoundedResources.java:13: warning: [line-length] The line is 77 columns long; the maximum is 48
+        java.io.FileNotFoundException, java.io.UnsupportedEncodingException {
+^
+1 warning
+2pih4j repair: 2 files, maximum line length 48, 2 repaired, 1 finding left.

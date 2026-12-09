@@ -1,0 +1,17 @@
+WidthContext.java:2: warning: [line-length] The line is 46 columns long; the maximum is 24; no candidate break makes it fit
+    static final String description = "short";
+^
+WidthContext.java:9: warning: [line-length] The line is 84 columns long; the maximum is 24; no candidate break makes it fit
+        String code = prefix; code += label + first * second + " before validation";
+^
+WidthContext.java:10: warning: [line-length] The line is 82 columns long; the maximum is 24; no candidate break makes it fit
+        String state = label; state = "start " + code + label + " before leaving";
+^
+WidthContext.java:21: warning: [line-length] The line is 105 columns long; the maximum is 24; no candidate break makes it fit
+        return java.util.List.of(/* preserve how values are selected */ call(index), index, description);
+^
+WidthContext.java:27: warning: [line-length] The line is 97 columns long; the maximum is 24; no candidate break makes it fit
+        return java.util.List.of(index, call(index), description /* keep this qualifier here */);
+^
+5 warnings
+2pih4j repair: 1 file, maximum line length 24, 1 repaired, 5 findings left.

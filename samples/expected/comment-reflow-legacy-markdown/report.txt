@@ -1,0 +1,11 @@
+MarkdownDocumentation.java:18: warning: [line-length] The line is 71 columns long; the maximum is 64; comment text is not rewrapped: its line breaks carry structure
+/// | Column | Meaning of the column in this table, which is too long |
+^
+MarkdownDocumentation.java:21: warning: [line-length] The line is 81 columns long; the maximum is 64; comment text is not rewrapped: the line belongs to a code example
+///     int indented = "indented code is kept exactly as written in the example";
+^
+MarkdownDocumentation.java:42: warning: [line-length] The line is 83 columns long; the maximum is 64; comment text is not rewrapped: the line belongs to a code example
+    ///     explains, and whose first line is too long for the limit of this sample
+^
+3 warnings
+2pih4j repair: 1 file, maximum line length 64, 1 repaired, 3 findings left.

@@ -1,0 +1,5 @@
+WideHeaders.java:10: warning: [line-length] The line is 83 columns long; the maximum is 53
+        "A field with a long description and a deliberately nontrivial initializer"
+^
+1 warning
+2pih4j repair: 1 file, maximum line length 53, 1 repaired, 1 finding left.

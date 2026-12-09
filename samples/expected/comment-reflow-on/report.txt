@@ -1,0 +1,17 @@
+PlainComments.java:28: warning: [line-length] The line is 86 columns long; the maximum is 64; comment text is not rewrapped: the comment reads as commented-out code
+    // int commented = compute(first, second, third, fourth, and more arguments here);
+^
+PlainComments.java:32: warning: [line-length] The line is 80 columns long; the maximum is 64; comment text is not rewrapped: its line breaks carry structure
+    // Name      Value    Description of the column that makes this row too long
+^
+PlainComments.java:36: warning: [line-length] The line is 89 columns long; the maximum is 64; comment text is not rewrapped: the comment holds a tool directive
+    // noinspection unused because the inspection would otherwise flag this field forever
+^
+PlainComments.java:43: warning: [line-length] The line is 90 columns long; the maximum is 64; comment text is not rewrapped: the comment spells characters with Unicode escapes
+    // The value \u00e9 is written as a Unicode escape, so the comment keeps its spelling.
+^
+PlainComments.java:46: warning: [line-length] The line is 87 columns long; the maximum is 64; comment text is not rewrapped: its comment markers or margins keep it from being rewrapped
+    /* A block comment that shares its line with both of its markers stays as it is. */
+^
+5 warnings
+2pih4j repair: 1 file, maximum line length 64, 1 repaired, 5 findings left.

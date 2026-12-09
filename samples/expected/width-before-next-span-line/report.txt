@@ -1,0 +1,8 @@
+NextTypeLine.java:2: warning: [line-length] The line is 10 columns long; the maximum is 8
+implements
+^
+NextTypeLine.java:3: warning: [line-length] The line is 13 columns long; the maximum is 8
+    Cloneable
+^
+2 warnings
+2pih4j repair: 1 file, maximum line length 8, 0 repaired, 2 findings left.

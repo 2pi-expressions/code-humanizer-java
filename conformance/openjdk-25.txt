@@ -1,0 +1,33 @@
+# OpenJDK 25 GA (jdk-25+36). First value is the Git commit.
+6c48f4ed707bf0b15f9b6098de30db8aae6fa40f
+# Entry id, SHA-256, and upstream path. Both legal notices accompany the selected sources.
+openjdk-jline  19e84613f84d320544f8b05a89f7f16bf9f4d718a9c31c2fbc60cac7817f6149  src/jdk.internal.le/share/classes/jdk/internal/org/jline/reader/impl/LineReaderImpl.java
+openjdk-jline  34e638172cdc7612baa341d0996f5b2a4bb80ed8449d468af2419e472c0c1a8c  src/jdk.internal.le/share/classes/jdk/internal/org/jline/utils/Display.java
+openjdk-jline  384217e7a8da45b7b8c3fd54570dc0b2cc7da81dd22cc352389f0e12476b96ca  src/jdk.internal.le/share/classes/jdk/internal/org/jline/utils/NonBlockingReader.java
+openjdk-jline  57721a91601dd90c54fd0061c85f3bf8e32a69374c1f19352049e84d019773d1  src/jdk.internal.le/share/classes/jdk/internal/org/jline/keymap/BindingReader.java
+openjdk-jline  5b72f1d6043e0ea5edcc640c6c3a6d111c55a74bc321d596dc6e274e32bf352d  src/jdk.internal.le/share/classes/jdk/internal/org/jline/reader/ParsedLine.java
+openjdk-jline  6253055052e2356e33b477b024178e13a05e2e0e63e0632ac5e02c38781c462f  src/jdk.internal.le/share/classes/jdk/internal/org/jline/reader/impl/BufferImpl.java
+openjdk-jline  6395f173b48de282ce03cf85491b4e045d3b42a9bf951adb39a751a0b893bd9e  src/jdk.internal.le/share/classes/jdk/internal/org/jline/terminal/impl/AbstractTerminal.java
+openjdk-jline  6b04b4d23d23b7941d72faf47d40d8343b6a908207e89439c6bb5d1836201beb  src/jdk.internal.le/share/classes/jdk/internal/org/jline/reader/impl/DefaultParser.java
+openjdk-jline  7e92fd5f394edc3279e29d09932959ef4b1765ea3f08a7d4bc6ab3da7d0bbfdc  src/jdk.internal.le/share/classes/jdk/internal/org/jline/utils/InfoCmp.java
+openjdk-jline  81856dab6cfafcfb347c53a8b08b86ef23dbf4dadcea9c737736a5d6bb036773  src/jdk.internal.le/share/classes/jdk/internal/org/jline/reader/LineReader.java
+openjdk-jline  8b3460227a9b4a5690116baeacc10abecf77078b9e41bd321117ad4b62076adf  src/jdk.internal.le/share/classes/jdk/internal/org/jline/keymap/KeyMap.java
+openjdk-jline  9ce3fbfdeb99a4d966e759de2451310ffa55aa1ce8c490eb311e0f4fae9473ff  src/jdk.internal.le/share/classes/jdk/internal/org/jline/utils/AttributedStringBuilder.java
+openjdk-jline  9e90656895febc25dc79f56ac91322497f7dccd3c5f3faa4bd79771aa005c72f  src/jdk.internal.le/share/classes/jdk/internal/org/jline/reader/impl/completer/ArgumentCompleter.java
+openjdk-jline  a6fb63a226b77b03cbd7559cce6cdc3e1ea8563af960b1dce2330c8e1dce1abf  src/jdk.internal.le/share/legal/jline.md
+openjdk-jline  aafccc4b6cd54fdac7ddb381ea47aaa9aca0b59b30b56e2647956c87e8cd7847  src/jdk.internal.le/share/classes/jdk/internal/org/jline/reader/impl/completer/AggregateCompleter.java
+openjdk-jline  effadd8b5e69a52e9f6d724b9ed6d9512ed19cb38f85ac3c775e068e6663bb44  src/jdk.internal.le/share/classes/jdk/internal/org/jline/utils/AttributedString.java
+openjdk-jline  f23c674dd2f9d6b1803be39e8650f3c209871a4d659194c78981211a1756d106  src/jdk.internal.le/share/classes/jdk/internal/org/jline/terminal/impl/LineDisciplineTerminal.java
+openjdk-xerces  00f97b7892c2086be6f712dd6ceff5844e670f2712644636db0c1fe049c6c470  src/java.xml/share/classes/com/sun/org/apache/xerces/internal/impl/dv/xs/DurationDV.java
+openjdk-xerces  0629f8409e3282e6b9021f8fcf5d2c1e149d3f41260ec491959a681d26405806  src/java.xml/share/classes/com/sun/org/apache/xerces/internal/util/NamespaceSupport.java
+openjdk-xerces  0c3ddce419733c8bb4e0047b1e6487c9c25e9105db8afc605bef4e423ba9c300  src/java.xml/share/classes/com/sun/org/apache/xerces/internal/impl/xs/XMLSchemaValidator.java
+openjdk-xerces  0deb27fbf11d1f24880dd0650a8384f3f66d118235d7cff179c9238717b21400  src/java.xml/share/classes/com/sun/org/apache/xerces/internal/util/XML11Char.java
+openjdk-xerces  212d038c5c5c0485352ec36f2d6728cd9f43d8d33358999f9cfd89f57fda71ad  src/java.xml/share/classes/com/sun/org/apache/xerces/internal/impl/xpath/regex/ParserForXMLSchema.java
+openjdk-xerces  2b9e9bb69867a5e2b1ca198c4b55cada7b154f5b89a4ca5e44911d0ed0be7e5c  src/java.xml/share/classes/com/sun/org/apache/xerces/internal/xni/XMLString.java
+openjdk-xerces  33c2e03ba460df3a923b90a862d1b89532ad0ad78dfb4a7c2d468e6eb5911075  src/java.xml/share/classes/com/sun/org/apache/xerces/internal/impl/dv/xs/AbstractDateTimeDV.java
+openjdk-xerces  43cf1bc00308587ba9d10d6bef0b6373030b6548a531b8a211210eaade4e0560  src/java.xml/share/classes/com/sun/org/apache/xerces/internal/util/XMLChar.java
+openjdk-xerces  47aa645519b215e916f6d23ae8feb741e61adaa63eba993c49195b74411eb074  src/java.xml/share/classes/com/sun/org/apache/xerces/internal/impl/xpath/regex/RegularExpression.java
+openjdk-xerces  4934da2880fe792a819ac537f174b5c013cde2dcf9a153aa475a0b567b4f486a  src/java.xml/share/classes/com/sun/org/apache/xerces/internal/xni/XMLAttributes.java
+openjdk-xerces  4a6bf6b367193ee68681cb2d9fed30ffc5d62dd2d477bd62e0271707d71b3244  src/java.xml/share/legal/xerces.md
+openjdk-xerces  5e7ce7af62a8e9d3151acf6f9146188c1ff59b3d36806568140a3c9ee3987b83  src/java.xml/share/classes/com/sun/org/apache/xerces/internal/util/SymbolTable.java
+openjdk-xerces  7f88bf302923fb7d599bd9168181d1ee9c5d0cca7fe2a8849c39dc4da1d088f8  src/java.xml/share/classes/com/sun/org/apache/xerces/internal/impl/xs/XSConstraints.java

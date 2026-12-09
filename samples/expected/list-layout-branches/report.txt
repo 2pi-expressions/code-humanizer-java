@@ -1,0 +1,5 @@
+InterruptedSeparators.java:9: warning: [list-element-line] When a list's elements span lines, each separator ends its line
+            , "three"
+            ^
+1 warning
+2pih4j repair: 6 files, maximum line length 100, 4 repaired, 1 finding left.

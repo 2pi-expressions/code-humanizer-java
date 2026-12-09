@@ -1,0 +1,8 @@
+GenericRecords.java:4: warning: [javadoc-tags] The documentation comment has no '@param count' tag
+/**
+^
+TagSafety.java:12: warning: [javadoc-tags] The documentation comment has no '@param <Type>' tag
+    /**
+    ^
+2 warnings
+2pih4j repair: 2 files, maximum line length 69, 1 repaired, 2 findings left.

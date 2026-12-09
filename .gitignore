@@ -1,0 +1,6 @@
+.gradle/
+build/
+.idea/
+/local-java-projects.txt
+!**/src/**/build/
+!**/src/**/build/**

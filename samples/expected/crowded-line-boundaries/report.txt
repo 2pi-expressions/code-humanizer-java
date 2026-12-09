@@ -1,0 +1,20 @@
+CrowdedLines.java:11: warning: [line-length] The line is 79 columns long; the maximum is 47
+            "a long first part of one line that cannot be abbreviated", "end");
+^
+CrowdedLines.java:14: warning: [line-length] The line is 62 columns long; the maximum is 47; comment text is not rewrapped: its comment markers or margins keep it from being rewrapped
+            /* continue this operand, not the argument list */
+^
+CrowdedLines.java:25: warning: [line-length] The line is 57 columns long; the maximum is 47
+                + input /* an argument comment that stays
+^
+CrowdedLines.java:26: warning: [line-length] The line is 54 columns long; the maximum is 47
+            with the adjacent concatenation */, input)
+^
+CrowdedLines.java:33: warning: [line-length] The line is 79 columns long; the maximum is 47
+        String[] parts = { // the comment introduces the contents of this array
+^
+CrowdedLines.java:39: warning: [line-length] The line is 56 columns long; the maximum is 47
+            ], /* a second argument owns this comment */
+^
+6 warnings
+2pih4j repair: 1 file, maximum line length 47, 1 repaired, 6 findings left.

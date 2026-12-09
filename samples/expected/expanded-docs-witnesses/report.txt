@@ -1,0 +1,5 @@
+DecimalKeyWidths.java:27: warning: [key-value-pairs] The pairs of this key-value list do not all fit on lines of their own, so each key and each value is on a line of its own, the value one unit deeper
+            "input" /* belongs to the key */
+            ^
+1 warning
+2pih4j repair: 2 files, maximum line length 44, 2 repaired, 1 finding left.

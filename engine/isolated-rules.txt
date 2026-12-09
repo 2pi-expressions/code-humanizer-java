@@ -1,0 +1,19 @@
+# Standard rule ID followed by the rule's implementation methods (JaCoCo class#method names).
+blank-line-indentation Blocks#blankLines
+blank-line-run Blocks#blankRuns Blocks#isCountedBlank
+case-placement Blocks#casePlacement Blocks#breakBefore
+closing-marker-line Blocks#closingLine Blocks#breakBefore
+continuation-keyword Continuations#keywords Continuations#isContinuationKeyword Continuations#join
+empty-block Contents#emptyBlocks Contents#collect Contents#needsComment Contents#nothingBetween
+final-newline Contents#finalNewline
+indentation-characters Blocks#characters
+line-comment-space Whitespace#lineComments
+literal-control-character Contents#controlCharacters Contents#escape
+long-suffix Contents#longSuffixes
+markers-close-together Blocks#together Blocks#closesManyLines Blocks#closesApart Blocks#joinClosers
+multiline-body-braces Braces#bodies Braces#analyze Braces#edits Braces#start Braces#end Braces#headerEnd Braces#between Braces#following Braces#hasLineBreak Braces#candidate Braces#startsOnLaterLine Braces#keywordReason Braces#restAfterSemicolon Braces$BodyScanner#visitIf Braces$BodyScanner#visitForLoop Braces$BodyScanner#visitEnhancedForLoop Braces$BodyScanner#visitWhileLoop Braces$BodyScanner#visitDoWhileLoop Braces$BodyScanner#loop Braces$BodyScanner#body Braces$BodyScanner#reason Braces$Split#of Braces$Split#hasTrailing Braces$Split#remainingHasComment Braces$Split#remainingWhitespaceHasLineBreak Braces$Split#trailingEndOffset Braces$Split#firstComment
+opening-marker-line Blocks#openingLine Blocks#isTextBlock
+operator-line Operators#violations Operators$2#visitBinary Operators$2#visitInstanceOf Operators$2#visitConditionalExpression Operators#check Operators#lineBreak Operators#comment StringLiteralReflow#alignedJoin StringLiteralReflow#ordinary
+stray-semicolon Contents#straySemicolons Contents#onlyStraySemicolons Contents#isStray
+top-level-type-name Declarations#typeName Declarations#unitName
+trailing-whitespace Whitespace#trailing

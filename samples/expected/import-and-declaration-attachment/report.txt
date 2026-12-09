@@ -1,0 +1,26 @@
+DeclaratorComment.java:2: warning: [array-type-style] Array brackets belong to the type, not to the name
+    int first, lineBroken[
+        ^
+DeclaratorComment.java:2: warning: [single-declaration] Each variable has a declaration of its own
+    int first, lineBroken[
+               ^
+DeclaratorComment.java:3: warning: [single-declaration] Each variable has a declaration of its own
+        ] = { 1 }, remaining;
+                   ^
+DeclaratorComment.java:4: warning: [array-type-style] Array brackets belong to the type, not to the name
+    int plain, before/* keeps its declarator */[] = { 2 };
+        ^
+DeclaratorComment.java:4: warning: [single-declaration] Each variable has a declaration of its own
+    int plain, before/* keeps its declarator */[] = { 2 };
+               ^
+DeclaratorComment.java:5: warning: [single-declaration] Each variable has a declaration of its own
+    int[] a, b; // this describes both
+             ^
+DeclaratorComment.java:9: warning: [overloads-together] The overloads of 'pick' follow each other; other members separate this one from the one before
+    int pick(int item) { return item; }
+    ^
+TrailingImportComment.java:1: warning: [import-separation] A blank line separates the imports from the first top-level type and its leading comments
+import java.util.List; /* belongs to the import */ class TrailingImportComment {
+                                                   ^
+8 warnings
+2pih4j repair: 3 files, maximum line length 120, 2 repaired, 8 findings left.

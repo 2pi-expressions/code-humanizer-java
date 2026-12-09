@@ -1,0 +1,8 @@
+SymbolBoundaries.java:1: warning: [line-length] The line is 24 columns long; the maximum is 22
+class SymbolBoundaries {
+^
+SymbolBoundaries.java:2: warning: [line-length] The line is 51 columns long; the maximum is 22; no candidate break makes it fit
+    String hyphen = " -abcdefghijklmnopqrstuvwxyz";
+^
+2 warnings
+2pih4j repair: 1 file, maximum line length 22, 1 repaired, 2 findings left.

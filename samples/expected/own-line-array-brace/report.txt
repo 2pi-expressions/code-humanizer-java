@@ -1,0 +1,5 @@
+BracesByOwner.java:16: warning: [continuation-keyword] 'else' continues the statement before it, so it does not begin a line
+        else {
+        ^
+1 warning
+2pih4j repair: 1 file, maximum line length 120, 1 repaired, 1 finding left.
