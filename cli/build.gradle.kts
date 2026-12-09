@@ -48,6 +48,7 @@ graalvmNative {
     }
     binaries.configureEach {
         javaLauncher = nativeLauncher
+        buildArgs.add("-march=compatibility")
     }
     binaries.named("main") {
         sharedLibrary = false
