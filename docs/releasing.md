@@ -29,6 +29,12 @@ and version before it stages any release files.
 
 ## Rehearse or publish
 
+Run **Checks** from GitHub Actions with **Build development distribution candidates** selected to
+build and exercise the native packages from a branch. The standard public runners cover Linux
+x86-64 and ARM64, macOS Intel and Apple Silicon, and Windows x86-64. The Intel Mac build uses Liberica
+Native Image Kit. A tag waits for the native process tests and the package checks across the matrix.
+[GitHub-hosted runners](https://docs.github.com/en/actions/reference/runners/github-hosted-runners)
+
 A tag stages an inspectable workflow artifact. The default rehearsal uses a disposable signing key
 for Maven Central bundles. Set the repository variable `RELEASE_PUBLISH` to `true` for authorized
 production tag runs. Set it to `validate` on a separate tag to exercise the publishing services
@@ -38,7 +44,8 @@ destinations named below. Rehearsal and validation runs each leave their own tag
 With `RELEASE_PUBLISH` set to `true`,
 the release job first validates the Humanizer plugin with the Gradle Plugin Portal. It then publishes the
 annotations, syntax, engine and CLI libraries to Maven Central. Once Central serves the libraries,
-the job submits the plugin and attaches the CLI ZIP to a GitHub release.
+the job submits the plugin and attaches the [CLI packages and archives](../cli/README.md#download)
+to a GitHub release, alongside the Homebrew cask and `SHA256SUMS`.
 Gradle’s Plugin Portal reviews first-time submissions.
 [Gradle Plugin Portal publishing](https://docs.gradle.org/current/userguide/publishing_gradle_plugins.html)
 Set `SIGNING_KEY` and `SIGNING_PASSWORD` for the signing step and

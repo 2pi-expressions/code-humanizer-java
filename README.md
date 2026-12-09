@@ -119,7 +119,8 @@ repairs. The [Gradle sample](samples/gradle/README.md) has a non-Java root and t
 
 ## Command line
 
-Get `2pih4j` from [GitHub Releases](https://github.com/2pi-expressions/code-humanizer-java/releases).
+Get `2pih4j` from **Assets** on the [Releases page](https://github.com/2pi-expressions/code-humanizer-java/releases).
+Choose the release file that names your operating system and CPU. See [CLI downloads and installation](cli/README.md#download).
 Build the launcher from a checkout with `./gradlew :cli:installDist`, under `cli/build/install/2pih4j`, or one runnable jar
 with `./gradlew :cli:allJar`. Both run on a JDK. For a standalone executable that needs no Java installation, build
 `./gradlew :cli:nativeCompile` with GraalVM; it is written to `cli/build/native/nativeCompile/2pih4j`. Every form
