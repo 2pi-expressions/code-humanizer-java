@@ -2,6 +2,9 @@
 
 [![License](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![Build checks](https://github.com/2pi-expressions/code-humanizer-java/actions/workflows/check.yml/badge.svg)](https://github.com/2pi-expressions/code-humanizer-java/actions/workflows/check.yml)
+[![Maven Central](https://img.shields.io/maven-central/v/com.2pi-expressions.humanizer/twopi-humanizer-java-cli)](https://central.sonatype.com/artifact/com.2pi-expressions.humanizer/twopi-humanizer-java-cli)
+[![Gradle Plugin Portal](https://img.shields.io/gradle-plugin-portal/v/com.2pi-expressions.humanizer.java?label=Gradle%20Plugin%20Portal)](https://plugins.gradle.org/plugin/com.2pi-expressions.humanizer.java)
+[![GitHub Releases](https://img.shields.io/github/v/release/2pi-expressions/code-humanizer-java?sort=date&include_prereleases=true&label=GitHub%20Releases)](https://github.com/2pi-expressions/code-humanizer-java/releases)
 
 **Code style is for people.** Compilers check syntax. Humanizer uses that syntax to preserve and improve the layout
 people rely on to read, review, and maintain code.
