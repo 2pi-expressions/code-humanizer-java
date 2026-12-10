@@ -28,7 +28,7 @@ for a first change to Code Humanizer itself.
 |---|---|
 | Java source it checks and repairs | **Java 8 to Java 25**, read with javac's parser. javac reads source only up to its own version, so the newest source a run can read is that of the JDK running it, and javac 25 reads no source older than Java 8. Use `--source-level 17` to check or repair Java 17 source on a newer JDK. |
 | Running `2pih4j` on a JVM | **JDK 17 or newer.** A JRE is not enough: the command reads Java with the JDK's own compiler. Use JDK 25 to read Java 25. |
-| Running the native `2pih4j` executable | **No Java installation.** The executable carries javac 25 and reads Java 8 to 25. It has been built and tested on Linux x86-64. |
+| Running the native `2pih4j` executable | **No Java installation.** The executable carries javac 25 and reads Java 8 to 25. See the [CLI downloads](cli/README.md#download) for supported platforms. |
 | Running the Gradle plugin | **Gradle 9**, which runs on JDK 17 or newer. When Gradle's own JDK is older than 25, the plugin runs Code Humanizer on a JDK 25 toolchain, which Gradle finds or provisions. |
 | Using the annotations | **Java 8 or newer.** |
 | Building Code Humanizer | **JDK 25** and **JDK 17** for packaged-command tests. Use the Gradle 9.9.1 wrapper. See the [release guide](docs/releasing.md) for Javadoc and the [CLI guide](cli/README.md) for native builds. |

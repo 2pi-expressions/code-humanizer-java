@@ -9,9 +9,10 @@ rule engine, through the `2pih4j` command and the Gradle plugin.
 - `annotations` compiles to Java 8 bytecode. `syntax`, `engine`, `cli`, and the Gradle plugin target Java 17.
   The conformance harness and Java 25 syntax tests use JDK 25. Packaged JVM checks run on JDK 17 by default.
 - Tests use JUnit Jupiter 6.1.3 and AssertJ, without a mocking framework.
-- `cli` also builds a standalone `2pih4j` executable with GraalVM 25 Native Image, compressed with UPX. Its
-  reachability metadata comes from runs of every command under GraalVM's tracing agent (`nativeMetadata`), and
-  `nativeProcessTest` runs the packaged-command tests against it. The Linux x86-64 build has passed the packaged-command tests. Both tasks are explicit gates, outside `check`.
+- `cli` builds a standalone `2pih4j` executable with JDK 25 Native Image. Linux release binaries use UPX
+  compression. Its reachability metadata comes from runs of every command under GraalVM's tracing
+  agent (`nativeMetadata`). The [distribution workflow](../releasing.md) runs `nativeProcessTest` on
+  each release target. Both Gradle tasks are explicit gates outside `check`.
 
 ## Conformance harness
 

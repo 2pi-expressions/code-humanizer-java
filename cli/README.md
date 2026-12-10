@@ -15,7 +15,7 @@ Choose the file matching your OS and processor. `x86_64` identifies Intel and AM
 | Linux | x86-64, ARM64 | `.tar.gz`, `.deb`, `.rpm`, or Arch `.pkg.tar.zst` |
 | macOS | Intel, Apple Silicon | ZIP or `2pih4j.rb` cask for a Homebrew tap |
 | Windows | x86-64 | Portable ZIP containing `2pih4j.exe` |
-| JVM | Any platform with Java 17 or later | `jvm-any.zip` |
+| JVM | Any platform with JDK 17 or later | `jvm-any.zip` |
 
 Native archives run without a Java installation. Linux packages install `2pih4j` on your path and
 target glibc 2.35 or newer. Use `apt install ./FILE.deb`, `dnf install ./FILE.rpm`, or
@@ -44,10 +44,9 @@ with GraalVM Native Image instead:
 cli/build/native/nativeCompile/2pih4j --help
 ```
 
-The native executable needs no Java installation: it carries javac 25 and reads Java 8 to 25. It is optimized for
-size and compressed with UPX. GraalVM builds it for the operating system and processor it runs on, so each
-platform needs its own build. The native launcher has been built and tested on Linux x86-64.
-Run the packaged-command tests in each target environment.
+The native executable carries javac 25 and reads Java 8 to 25 without a Java installation. The Linux
+release binaries are compressed with UPX. Each operating system and processor combination needs
+its own build. Run the packaged-command tests in each target environment.
 
 ```sh
 ./gradlew :cli:nativeProcessTest
