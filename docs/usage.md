@@ -1,7 +1,8 @@
 # Using the 2π Code Humanizer
 
 Run the modern Gradle plugin with Gradle 9 and a JDK 25 toolchain. The same engine is available as the standalone
-`2pih4j` command. The [formatting contract](formatting-contract.md) explains the rules and the layouts they accept.
+[`2pih4j` command](installation.md). The [formatting contract](formatting-contract.md) explains the rules and the
+layouts they accept.
 
 ## Install in a Gradle build
 

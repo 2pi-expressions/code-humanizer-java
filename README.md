@@ -16,11 +16,14 @@ and repairs the ones it can settle safely. Deliberate layouts that satisfy its r
 [Why a Java Code Humanizer](docs/why.md) explains why the project exists, and
 [how Java Humanizer helps people read code](docs/style.md) explains the style and the reasons for its choices.
 
-From the [checkout layout below](#development-setup) with JDK 25, run `./gradlew :cli:installDist` and try
-`cli/build/install/2pih4j/bin/2pih4j --help`. For a first check, pass `check path/to/File.java` to that command
-using a Java file you know. The findings point to the applicable rule and explain the repair. The
-[usage guide](docs/usage.md) shows how to preview and apply repairs. Use [Contributing](docs/contributing.md)
-for a first change to Code Humanizer itself.
+## Command line
+
+Download `2pih4j` for Linux, macOS, or Windows and run `2pih4j check path/to/File.java` with a Java file
+you know. The native command needs no Java installation. [Manual installation and first run](docs/installation.md) ·
+[Release downloads](https://github.com/2pi-expressions/code-humanizer-java/releases)
+
+The findings point to the applicable rules and explain the repairs. The [usage guide](docs/usage.md) shows how
+to preview and apply repairs. Use [Contributing](docs/contributing.md) for a first change to Code Humanizer itself.
 
 ## Supported Java versions
 
@@ -28,7 +31,7 @@ for a first change to Code Humanizer itself.
 |---|---|
 | Java source it checks and repairs | **Java 8 to Java 25**, read with javac's parser. javac reads source only up to its own version, so the newest source a run can read is that of the JDK running it, and javac 25 reads no source older than Java 8. Use `--source-level 17` to check or repair Java 17 source on a newer JDK. |
 | Running `2pih4j` on a JVM | **JDK 17 or newer.** A JRE is not enough: the command reads Java with the JDK's own compiler. Use JDK 25 to read Java 25. |
-| Running the native `2pih4j` executable | **No Java installation.** The executable carries javac 25 and reads Java 8 to 25. See the [CLI downloads](cli/README.md#download) for supported platforms. |
+| Running the native `2pih4j` executable | **No Java installation.** The executable carries javac 25 and reads Java 8 to 25. See [manual installation](docs/installation.md) for supported platforms. |
 | Running the Gradle plugin | **Gradle 9**, which runs on JDK 17 or newer. When Gradle's own JDK is older than 25, the plugin runs Code Humanizer on a JDK 25 toolchain, which Gradle finds or provisions. |
 | Using the annotations | **Java 8 or newer.** |
 | Building Code Humanizer | **JDK 25** and **JDK 17** for packaged-command tests. Use the Gradle 9.9.1 wrapper. See the [release guide](docs/contributors/releasing.md) for Javadoc and the [CLI guide](cli/README.md) for native builds. |
@@ -116,16 +119,6 @@ settings, defaults, and task options are in the [configuration reference](docs/u
 Run `./gradlew humanizerSkill` to set up agent instructions. Modules share one build-level skill. Run
 `./gradlew humanizerCheck` before compiling edited Java, and `./gradlew humanizerRepair` to apply the available
 repairs. The [Gradle sample](samples/gradle/README.md) has a non-Java root and two Java subprojects.
-
-## Command line
-
-Get `2pih4j` from **Assets** on the [Releases page](https://github.com/2pi-expressions/code-humanizer-java/releases).
-Choose the release file that names your operating system and CPU. See [CLI downloads and installation](cli/README.md#download).
-Build the launcher from a checkout with `./gradlew :cli:installDist`, under `cli/build/install/2pih4j`, or one runnable jar
-with `./gradlew :cli:allJar`. Both run on a JDK. For a standalone executable that needs no Java installation, build
-`./gradlew :cli:nativeCompile` with GraalVM; it is written to `cli/build/native/nativeCompile/2pih4j`. Every form
-runs without Gradle and reads the same settings files. The [command-line module](cli/README.md) shows how to build
-and qualify the native executable, and the [command-line guide](docs/usage.md#cli) how to use the command.
 
 [License](LICENSE) · [Attribution](NOTICE)
 

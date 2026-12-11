@@ -6,6 +6,7 @@ follow the contributing and harness guides before editing the engine.
 
 - [Implementation overview](status/current-state.md) — the source model, rule engine, front ends and conformance checks.
 - [Why a Java Code Humanizer](why.md) — what Java's whole-file formatters cost and how the tool is tested.
+- [Install `2pih4j`](installation.md) — Linux packages, portable archives for Linux, macOS, and Windows, and the JDK launcher.
 - [Using the 2π Code Humanizer](usage.md) — the Gradle plugin and the `2pih4j` command, in another project.
 - [How Java Humanizer helps people read code](style.md) — the reasons for grouping, line breaks, and alignment.
 - [Formatting contract](formatting-contract.md) — the rules for Java: the behavior the implementation preserves and

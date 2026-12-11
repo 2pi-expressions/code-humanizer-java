@@ -6,26 +6,8 @@ This module builds `2pih4j`, the command that checks or repairs Java files. Foll
 
 ## Download
 
-Open **Assets** on the [Releases page](https://github.com/2pi-expressions/code-humanizer-java/releases).
-Choose the file matching your OS and processor. `x86_64` identifies Intel and AMD 64-bit processors.
-`arm64` identifies Apple Silicon and ARM64 Linux processors.
-
-| Platform | Architectures | Downloads |
-| --- | --- | --- |
-| Linux | x86-64, ARM64 | `.tar.gz`, `.deb`, `.rpm`, or Arch `.pkg.tar.zst` |
-| macOS | Intel, Apple Silicon | ZIP or `2pih4j.rb` cask for a Homebrew tap |
-| Windows | x86-64 | Portable ZIP containing `2pih4j.exe` |
-| JVM | Any platform with JDK 17 or later | `jvm-any.zip` |
-
-Native archives run without a Java installation. Linux packages install `2pih4j` on your path and
-target glibc 2.35 or newer. Use `apt install ./FILE.deb`, `dnf install ./FILE.rpm`, or
-`pacman -U ./FILE.pkg.tar.zst` with your usual administrator privileges. Extract the complete Windows ZIP
-before running `2pih4j.exe`. It includes the Visual C++ runtime DLLs used by the command.
-[Application-local Windows runtime files](https://learn.microsoft.com/en-us/cpp/windows/redistributing-visual-cpp-files)
-
-The Homebrew cask selects the right macOS ZIP and verifies its checksum. Add it to your tap to
-install the CLI from Homebrew. You can verify any package or ZIP against `SHA256SUMS` on the same
-release. [Homebrew taps](https://docs.brew.sh/How-to-Create-and-Maintain-a-Tap)
+Choose a released Linux package, a portable archive for Linux, macOS, or Windows, or the cross-platform
+JDK launcher. [Manual installation and first run](../docs/installation.md)
 
 ## Build and run
 
@@ -47,6 +29,9 @@ cli/build/native/nativeCompile/2pih4j --help
 The native executable carries javac 25 and reads Java 8 to 25 without a Java installation. The Linux
 release binaries are compressed with UPX. Each operating system and processor combination needs
 its own build. Run the packaged-command tests in each target environment.
+
+Use `./gradlew :cli:allJar` to build a single runnable JAR for a JDK. The JAR, unpacked JVM launcher,
+and native executable run without Gradle and read the same settings files.
 
 ```sh
 ./gradlew :cli:nativeProcessTest
