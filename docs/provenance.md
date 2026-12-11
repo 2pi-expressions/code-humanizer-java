@@ -46,7 +46,7 @@ rules explain what the tool will change. Gradle can set up the agent skill with
 the same guidance. The CLI and Gradle plugin have documented ways to install
 them, and the release workflow is set up to stage versioned artifacts for
 review.
-[Usage guide](usage.md) · [Build and release](releasing.md)
+[Usage guide](usage.md) · [Build and release](contributors/releasing.md)
 
 ## Who I hope will find it useful
 

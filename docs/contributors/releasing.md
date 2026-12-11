@@ -6,7 +6,7 @@ repository’s release job after the checks pass.
 Use JDK 25 for the source build and Javadoc and JDK 17 for the packaged-command tests.
 Use Temurin 25 for the published Javadoc.
 
-Pin each sibling in [build-inputs.json](../build-inputs.json) to its reviewed Git commit and commit
+Pin each sibling in [build-inputs.json](../../build-inputs.json) to its reviewed Git commit and commit
 those pins before computing the tag. Keep the pins on `main` and advance them in reviewed changes.
 The release job records the resolved commits with its artifacts.
 
@@ -44,7 +44,7 @@ destinations named below. Rehearsal and validation runs each leave their own tag
 With `RELEASE_PUBLISH` set to `true`,
 the release job first validates the Humanizer plugin with the Gradle Plugin Portal. It then publishes the
 annotations, syntax, engine and CLI libraries to Maven Central. Once Central serves the libraries,
-the job submits the plugin and attaches the [CLI packages and archives](../cli/README.md#download)
+the job submits the plugin and attaches the [CLI packages and archives](../../cli/README.md#download)
 to a GitHub release, alongside the Homebrew cask and `SHA256SUMS`.
 Gradle’s Plugin Portal reviews first-time submissions.
 [Gradle Plugin Portal publishing](https://docs.gradle.org/current/userguide/publishing_gradle_plugins.html)
@@ -67,13 +67,13 @@ ZIP compression. Review monthly file count, release size and release count in th
 
 ## Source notices
 
-For this release, use the project authors and the year in [NOTICE](../NOTICE)
+For this release, use the project authors and the year in [NOTICE](../../NOTICE)
 in new SPDX headers for project source. Keep dates already attached to existing
 work. Review the first-publication year when publishing new work, and preserve
 a file's attribution when moving or renaming it. Keep upstream notices and
 licenses with the code they apply to.
 
-[REUSE.toml](../REUSE.toml) applies repository-level metadata to files whose bytes need to stay
+[REUSE.toml](../../REUSE.toml) applies repository-level metadata to files whose bytes need to stay
 exact, such as formatter fixtures, and files without a suitable comment syntax.
 Use the REUSE tool to annotate new source and check a clean source checkout.
 

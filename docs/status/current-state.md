@@ -11,7 +11,7 @@ rule engine, through the `2pih4j` command and the Gradle plugin.
 - Tests use JUnit Jupiter 6.1.3 and AssertJ, without a mocking framework.
 - `cli` builds a standalone `2pih4j` executable with JDK 25 Native Image. Linux release binaries use UPX
   compression. Its reachability metadata comes from runs of every command under GraalVM's tracing
-  agent (`nativeMetadata`). The [distribution workflow](../releasing.md) runs `nativeProcessTest` on
+  agent (`nativeMetadata`). The [distribution workflow](../contributors/releasing.md) runs `nativeProcessTest` on
   each release target. Both Gradle tasks are explicit gates outside `check`.
 
 ## Conformance harness

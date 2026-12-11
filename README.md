@@ -31,7 +31,7 @@ for a first change to Code Humanizer itself.
 | Running the native `2pih4j` executable | **No Java installation.** The executable carries javac 25 and reads Java 8 to 25. See the [CLI downloads](cli/README.md#download) for supported platforms. |
 | Running the Gradle plugin | **Gradle 9**, which runs on JDK 17 or newer. When Gradle's own JDK is older than 25, the plugin runs Code Humanizer on a JDK 25 toolchain, which Gradle finds or provisions. |
 | Using the annotations | **Java 8 or newer.** |
-| Building Code Humanizer | **JDK 25** and **JDK 17** for packaged-command tests. Use the Gradle 9.9.1 wrapper. See the [release guide](docs/releasing.md) for Javadoc and the [CLI guide](cli/README.md) for native builds. |
+| Building Code Humanizer | **JDK 25** and **JDK 17** for packaged-command tests. Use the Gradle 9.9.1 wrapper. See the [release guide](docs/contributors/releasing.md) for Javadoc and the [CLI guide](cli/README.md) for native builds. |
 
 The [design decisions](docs/decisions.md#java-versions) explain these limits.
 
@@ -133,4 +133,4 @@ and qualify the native executable, and the [command-line guide](docs/usage.md#cl
 
 [How Code Humanizer for Java came to be](docs/provenance.md)
 
-[Build and release](docs/releasing.md)
+[Build and release](docs/contributors/releasing.md)
