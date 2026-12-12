@@ -5,6 +5,9 @@ SPDX-License-Identifier: Apache-2.0
 
 # Install the `2pih4j` command
 
+For package-managed installation and updates, add the [2π Expressions package feed](https://github.com/2pi-expressions/packages)
+for APT, DNF, pacman, Homebrew, or Scoop. The steps below use individual downloads.
+
 Open a [GitHub release](https://github.com/2pi-expressions/code-humanizer-java/releases) and expand
 **Assets**. The native `2pih4j-…` downloads run without a separate Java installation. The
 GitHub-generated **Source code** ZIP and tarball are for building from source.

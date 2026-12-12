@@ -19,7 +19,8 @@ and repairs the ones it can settle safely. Deliberate layouts that satisfy its r
 ## Command line
 
 Download `2pih4j` for Linux, macOS, or Windows and run `2pih4j check path/to/File.java` with a Java file
-you know. The native command needs no Java installation. [Manual installation and first run](docs/installation.md) ·
+you know. The native command needs no Java installation. [Install and update with a package manager](https://github.com/2pi-expressions/packages) ·
+[Manual installation and first run](docs/installation.md) ·
 [Release downloads](https://github.com/2pi-expressions/code-humanizer-java/releases)
 
 The findings point to the applicable rules and explain the repairs. The [usage guide](docs/usage.md) shows how
